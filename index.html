@@ -56,7 +56,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
-@media print{.js .rv{opacity:1;transform:none}.nav,.scrim{display:none}}
+@media print{.js .rv{opacity:1;transform:none}.nav,.scrim,.namefly{display:none}.hero h1.gone{color:var(--ink)}}
 </style>
 <script>
 /* Theme is set by the sun in Pilani, not by the visitor's settings: light from sunrise to sunset, dark otherwise. */
@@ -94,7 +94,11 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <style>
 .nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
 .nav .wrap{display:flex;align-items:center;gap:10px;height:52px}
-.nav .me{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;margin-right:auto}
+.nav .me{font-family:"Inter Display","Inter",-apple-system,sans-serif;font-weight:700;font-size:16px;letter-spacing:-.015em;text-decoration:none;white-space:nowrap;margin-right:auto}
+.js .nav .me{opacity:0}
+.namefly{position:fixed;inset:0;z-index:11;pointer-events:none;visibility:hidden;color:var(--ink);contain:strict}
+.namefly span{position:absolute;left:0;top:0;font-family:"Inter Display","Inter",-apple-system,sans-serif;font-weight:700;line-height:normal;white-space:pre;transform-origin:0 0}
+.hero h1.gone{color:transparent}
 .nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav ul li{flex:none}
 .nav ul a{display:block;padding:6px 10px;border-radius:999px;text-decoration:none;color:var(--ink2);font-size:14px;white-space:nowrap;transition:color .15s var(--ease)}
@@ -1210,6 +1214,63 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
     const upd = () => { hq = 0; const v = clamp01(window.scrollY / (hero.offsetHeight * 0.85)); hero.style.setProperty('--hp', v.toFixed(3)); };
     window.addEventListener('scroll', () => { if (!hq) hq = requestAnimationFrame(upd); }, { passive: true }); upd();
   }
+
+  /* ---------- the name lifts out of the hero and settles into the menu bar ---------- */
+  (() => {
+    const h1 = document.querySelector('.hero h1'), me = document.querySelector('.nav .me');
+    if (!h1 || !me) return;
+    const fly = document.createElement('div'); fly.className = 'namefly'; fly.setAttribute('aria-hidden', 'true'); document.body.appendChild(fly);
+    const io = (t) => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    let L = [], D = 300, r = .15, on = false, raf = 0, cur = -1;   // cur eases toward the scroll position, so a single wheel notch still plays smoothly
+    const glyphs = (el) => {
+      const t = el.firstChild, rg = document.createRange(), o = [];
+      for (let i = 0; i < t.length; i++) {
+        if (/\s/.test(t.data[i])) continue;
+        rg.setStart(t, i); rg.setEnd(t, i + 1); const b = rg.getClientRects()[0] || rg.getBoundingClientRect();
+        o.push({ ch: t.data[i], x: b.left, y: b.top });
+      }
+      return o;
+    };
+    const frame = () => {
+      raf = 0; if (!on) return;
+      const tgt = clamp01(window.scrollY / D);
+      if (reduce) { me.style.opacity = tgt > .5 ? 1 : 0; return; }
+      cur = cur < 0 ? tgt : cur + (tgt - cur) * .2;
+      if (Math.abs(tgt - cur) < .002) cur = tgt; else raf = requestAnimationFrame(frame);
+      const q = cur;
+      if (q <= 0) { fly.style.visibility = 'hidden'; h1.classList.remove('gone'); me.style.opacity = 0; return; }
+      h1.classList.add('gone');
+      const f = clamp01((q - .86) / .14), hr = h1.getBoundingClientRect(), n = L.length;
+      me.style.opacity = f; fly.style.opacity = 1 - f; fly.style.visibility = f >= 1 ? 'hidden' : 'visible';
+      L.forEach((l, i) => {
+        const t = clamp01((q - (i / (n - 1)) * .3) / .56), e = io(t), w = Math.sin(Math.PI * e), k = io(clamp01(t * 1.15));
+        const ax = hr.left + l.ox, ay = Math.max(hr.top + l.oy, l.by);
+        const x = ax + (l.bx - ax) * e, y = ay + (l.by - ay) * e - l.lift * w, sc = 1 + (r - 1) * k;
+        l.s.style.transform = `translate(${x.toFixed(2)}px,${y.toFixed(2)}px) rotate(${(l.rot * w).toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+      });
+    };
+    const measure = () => {
+      fly.textContent = ''; L = [];
+      on = getComputedStyle(me).display !== 'none';
+      if (!on) { h1.classList.remove('gone'); fly.style.visibility = 'hidden'; return; }
+      if (reduce) { me.style.transition = 'opacity .3s ease'; }
+      else {
+        const a = glyphs(h1), b = glyphs(me), hr = h1.getBoundingClientRect(), fs = parseFloat(getComputedStyle(h1).fontSize);
+        if (a.length !== b.length) { on = false; me.style.opacity = 1; return; }
+        r = parseFloat(getComputedStyle(me).fontSize) / fs;
+        a.forEach((g, i) => {
+          const s = document.createElement('span'); s.textContent = g.ch; s.style.fontSize = fs + 'px'; fly.appendChild(s);
+          L.push({ s, ox: g.x - hr.left, oy: g.y - hr.top, bx: b[i].x, by: b[i].y, lift: 14 + (i * 11) % 17, rot: (i % 2 ? 1 : -1) * (5 + (i * 5) % 7) });
+        });
+      }
+      let top = 0; for (let el = h1; el; el = el.offsetParent) top += el.offsetTop;
+      D = Math.min(Math.max(top + h1.offsetHeight * .5 - me.closest('.nav').offsetHeight, 180), innerHeight * .6);
+      cancelAnimationFrame(raf); raf = 0; cur = -1; frame();
+    };
+    window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(frame); }, { passive: true });
+    let rz = 0; window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(measure); });
+    measure(); if (document.fonts) document.fonts.ready.then(measure);
+  })();
 
   /* ---------- side-quest cards tilt toward the cursor ---------- */
   if (!reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
