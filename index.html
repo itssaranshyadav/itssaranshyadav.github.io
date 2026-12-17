@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saransh Yadav</title>
-<meta name="description" content="Saransh Yadav: final year at BITS Pilani, growth intern at Pocket FM (Jul to Dec 2026), open to product and growth roles from mid-2027. Projects: writer acquisition, blind AI vendor evaluation, pricing and a shipped finance app, plus product cases, analytics, certifications and leadership.">
+<meta name="description" content="Saransh Yadav: final year at BITS Pilani, growth intern at Pocket FM (Jul to Dec 2026), open to product and growth roles from mid-2027. Projects: writer acquisition, blind AI vendor evaluation, pricing and and Droplet, a personal finance app I built for myself.">
 <meta property="og:title" content="Saransh Yadav, growth work built like product">
-<meta property="og:description" content="Projects with the numbers behind them: writer acquisition at Pocket FM, a blind AI vendor test, pricing at BITS Sarthi, and Droplet, a finance app I shipped.">
+<meta property="og:description" content="Projects with the numbers behind them: writer acquisition at Pocket FM, a blind AI vendor test, pricing at BITS Sarthi, and Droplet, a personal finance app I built for myself.">
 <style>
 /* VOICE  calm and premium, like a product page: restraint first, motion that explains
    IDEA   a product launch page where the products are projects: each featured project has a living illustration that shows what happened
@@ -45,7 +45,7 @@ p{margin:0 0 14px}
 .sec{padding-block:clamp(72px,9vw,120px)}
 .alt{background:var(--alt)}
 .sh{margin-bottom:clamp(32px,4vw,52px)}
-.sh h2{font-size:clamp(38px,5.4vw,60px);font-weight:700}
+.sh h2{font-size:clamp(34px,4.2vw,48px);font-weight:700}
 .sh p{margin:14px 0 0;font-size:clamp(18px,1.9vw,21px);line-height:1.45;color:var(--ink2);max-width:36em}
 .lnk{color:var(--link);text-decoration:none;font-weight:500;white-space:nowrap}
 .lnk:hover{text-decoration:underline;text-underline-offset:3px}
@@ -53,7 +53,7 @@ p{margin:0 0 14px}
 .btn:hover{filter:brightness(1.08)}
 .btn.ghost{background:transparent;color:var(--link);box-shadow:inset 0 0 0 1px var(--link)}
 a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(--act);outline-offset:3px;border-radius:8px}
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv{opacity:1;transform:none}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 @media print{.js .rv{opacity:1;transform:none}.nav,.scrim,.namefly{display:none}.hero h1.gone{color:var(--ink)}}
@@ -92,7 +92,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);transition:background-color .8s ease}
 .nav .wrap{display:flex;align-items:center;gap:10px;height:52px}
 .nav .me{font-family:"Inter Display","Inter",-apple-system,sans-serif;font-weight:700;font-size:16px;letter-spacing:-.015em;text-decoration:none;white-space:nowrap;margin-right:auto}
 .js .nav .me{opacity:0}
@@ -103,12 +103,13 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .nav ul li{flex:none}
 .nav ul a{display:block;padding:6px 10px;border-radius:999px;text-decoration:none;color:var(--ink2);font-size:14px;white-space:nowrap;transition:color .15s var(--ease)}
 .nav ul a:hover{color:var(--ink)}
+.nav ul a.on{color:var(--ink);background:var(--alt)}
 .nav .cta{min-height:32px;padding:0 14px;font-size:14px}
-@media(max-width:700px){.nav .me,.nav .cta{display:none}.nav ul{margin:0 auto}}
+@media(max-width:700px){.nav .me{display:none}.nav .cta{min-height:30px;padding:0 12px;font-size:13px}.nav ul{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.nav ul a{padding:6px 8px;font-size:13.5px}}
 </style>
 <nav class="nav" aria-label="Sections"><div class="wrap">
 <a class="me" href="#top">Saransh Yadav</a>
-<ul><li><a href="#featured">Projects</a></li><li><a href="#more">Side quests</a></li><li><a href="#experience">Experience</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#about">About</a></li></ul>
+<ul><li><a href="#featured">Projects</a></li><li><a href="#more">Side quests</a></li><li><a href="#experience">Experience</a></li><li><a href="#credentials">Certifications</a></li><li><a href="#about">About</a></li></ul>
 
 <a class="btn cta" href="#contact">Get in touch</a>
 </div></nav>
@@ -120,8 +121,8 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .hero .bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,transparent,var(--bg))}
 .hero .txt{position:relative;padding-block:clamp(48px,7vw,110px);max-width:min(52%,760px)}
 .hero h1{font-size:clamp(52px,7vw,112px);font-weight:700;letter-spacing:-.035em;animation:rise 1s var(--ease) both}
-.hero .tag{font-family:"Inter Display","Inter",sans-serif;font-size:clamp(26px,3vw,42px);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-top:12px;color:var(--ink2);animation:rise 1s .08s var(--ease) both}
-.hero .tag b{font-weight:600;color:var(--ink)}
+.hero .tag{font-family:"Inter Display","Inter",sans-serif;font-size:clamp(24px,2.6vw,36px);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-top:12px;color:var(--ink);animation:rise 1s .08s var(--ease) both}
+.hero .tag b{font-weight:600;color:inherit}
 .hero .lede{max-width:33em;margin:24px 0 0;font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--ink2);animation:rise 1s .16s var(--ease) both}
 .hero .lede b{color:var(--ink);font-weight:500}
 .hero .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:32px;animation:rise 1s .24s var(--ease) both}
@@ -173,14 +174,14 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <div class="wrap" style="width:100%"><div class="txt">
 <h1 class="dsp">Saransh Yadav</h1>
 <p class="tag">Growth work, <b>built like product.</b></p>
-<p class="lede">I'm a final-year engineering student at <b>BITS Pilani</b>, with a minor in finance, and spent July to December 2026 as a growth intern at <b>Pocket FM</b>. I build the systems behind growth numbers, from cohort pipelines and blind tests to pricing and my own app, and then hand them over so they keep running.</p>
+<p class="lede">I'm a final-year chemical engineering student at <b>BITS Pilani</b>, minoring in finance. From July to December 2026 I was a growth intern at <b>Pocket FM</b>, where I ran writer acquisition over WhatsApp and push and co-built a blind test of AI image and video models.</p>
 </div></div>
 <p class="place"><b>BITS Pilani</b> · Graduating May 2027</p>
 </header>
 
 <style>
 .feats{display:grid;gap:20px}
-.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:stretch;padding:clamp(24px,4vw,56px);border-radius:36px;background:var(--alt)}
+.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:stretch;padding:clamp(24px,4vw,56px);border-radius:24px;background:var(--alt)}
 .feat:nth-child(even) .ft{order:2}
 .feat.pfm{background:light-dark(color-mix(in srgb,#E51A4D 7%,#f5f5f7),color-mix(in srgb,#E51A4D 15%,#141415))}
 .feat.drop{background:light-dark(#f4f0fb,#1e1433)}
@@ -197,7 +198,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .role{font-size:15px;color:var(--ink2);margin:20px 0 0}
 .role b{color:var(--ink);font-weight:600}
 .feat .go{display:inline-block;margin-top:18px;font-size:17px}
-.viz{position:relative;min-height:380px;border-radius:28px;background:var(--raised);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.viz{position:relative;min-height:380px;border-radius:18px;background:var(--raised);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
 .viz .lbl{position:absolute;left:20px;bottom:14px;font-size:12px;color:var(--ink3)}
 #phone{min-height:440px}
 #phone .lbl{top:20px;bottom:auto}
@@ -205,7 +206,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @media(max-width:480px){.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats div:last-child{grid-column:1 / -1}}
 </style>
 <section class="sec" id="featured" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">Featured projects.</h2><p>Three pieces of work I'm proudest of.</p></div>
+<div class="sh"><h2 class="dsp">Featured projects</h2></div>
 <div class="feats">
 
 <article class="feat rv pfm" style="--k:var(--pfm)">
@@ -213,6 +214,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <h3>Turning one-off sends into a writer acquisition system</h3>
 <p class="s">Listeners were invited to write their own stories, but WhatsApp and push sends were one-off experiments. I built a repeatable pipeline from cohort to send to result, then trained ops to run it.</p>
 <div class="stats"><div><b data-n="316">316</b><span>books from 241 writers</span></div><div><b data-n="176">176</b><span>first chapters published, 56% of those books</span></div><div><b data-n="3" data-s="×">3×</b><span>WhatsApp click-through vs early Sep</span></div></div>
+<div class="p2w" aria-label="176 of 316 books published a first chapter"><span class="tr"><i></i></span><span class="pl">316 books, 176 with a first chapter</span></div>
 <p class="role"><b>My role:</b> owned the WhatsApp and push channels end to end, from cohort rules to sends and measurement.</p>
 <a class="lnk go" href="#writers">See the full project ›</a></div>
 <div class="viz"><canvas id="pipe" tabindex="0" aria-label="Animated illustration: listeners pass four cohort gates (define, extract, refine, deduplicate); those who start writing land as books, counting up to 316."></canvas><span class="lbl">Illustration.</span></div>
@@ -221,13 +223,12 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <article class="feat rv pfm" style="--k:var(--pfm)">
 <div class="ft"><span class="k">Pocket FM, AI tooling</span>
 <h3>The blind test behind a 70% cheaper AI deal</h3>
-<p class="s">Pocket FM was using several image and video generation models. My AVP and I built a site that shows creators unlabelled outputs side by side and asks them to pick, so the ranking rests on preference alone. The top-ranked models came from a vendor we already worked with, and the ranking led to a new deal with them.</p>
+<p class="s">My AVP and I built a site that shows creators unlabelled outputs from several image and video models side by side, so the ranking rests on preference alone. The top-ranked models came from a vendor we already worked with, and the ranking led to a new deal with them.</p>
 <div class="stats"><div><b data-n="907">907</b><span>blind rankings</span></div><div><b data-n="144">144</b><span>creator reviewers, 19 briefs</span></div><div><b data-n="70" data-s="%">70%</b><span>lower rate than our previous deal with the same vendor</span></div></div>
 <p class="role"><b>My role:</b> co-built the evaluation site with my AVP, just the two of us, and turned the votes into the vendor ranking.</p>
 <a class="lnk go" href="#blind">See the full project ›</a></div>
 <div class="viz" id="vote" aria-label="Animated illustration: unlabelled model outputs side by side; votes are tallied into a ranking."><div class="vote"><div class="vh"><span>Brief <b id="vb">1</b> of 19</span><span>Which output do you prefer?</span></div><div class="vg" id="vg"></div><div class="vt" id="vt"></div><div class="vf"><span>Rankings so far</span><b id="vc">0</b></div><span class="vl">Illustration. Vendors not named.</span></div></div>
 </article>
-
 
 <article class="feat rv sarthi" style="--k:var(--sarthi)">
 <div class="ft"><span class="k">BITS Sarthi, Strategy &amp; Growth Lead</span>
@@ -294,29 +295,35 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .seg{display:inline-flex;max-width:100%;overflow-x:auto;scrollbar-width:none;gap:4px;padding:4px;border-radius:999px;background:var(--raised);margin-bottom:28px}
 .seg button{flex:none;min-height:36px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--ink2);font:inherit;font-size:15px;font-weight:500;cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease)}
 .seg button[aria-pressed=true]{background:var(--alt);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.c{position:relative;display:flex;flex-direction:column;padding:24px;border-radius:28px;text-decoration:none;background:var(--raised);box-shadow:0 1px 2px rgba(0,0,0,.04);translate:0 0;scale:1;transition:translate .45s var(--ease),scale .45s var(--ease),box-shadow .45s var(--ease),background-color .45s var(--ease),opacity .8s var(--ease),transform .8s var(--ease)}
-.c:hover,.c:focus-visible{z-index:2;translate:0 -12px;scale:1.04;background:light-dark(#fff,#2c2c2e);box-shadow:light-dark(0 40px 70px -28px rgba(0,0,0,.32),0 40px 70px -28px rgba(0,0,0,.9)),light-dark(0 14px 28px -14px rgba(0,0,0,.16),0 0 0 1px rgba(255,255,255,.1))}
-.c:active{scale:1.02;translate:0 -6px}
-.c .k{font-size:13px;font-weight:600;color:var(--k)}
-.c .w{font-size:13px;color:var(--ink3);margin-top:2px}
-.c h3{font-size:19px;font-weight:600;line-height:1.25;letter-spacing:-.01em;margin-top:12px}
-.c .n{font-family:"Inter Display","Inter",sans-serif;font-weight:700;letter-spacing:-.03em;font-size:clamp(36px,3.4vw,44px);line-height:1;margin-top:auto;padding-top:28px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.c .cp{font-size:14px;line-height:1.4;color:var(--ink2);margin-top:6px}
-.c .go{margin-top:14px;font-size:15px;color:var(--link);font-weight:500;transition:transform .3s var(--ease)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.c{position:relative;display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr) minmax(0,270px) minmax(0,8.5rem) auto;grid-template-rows:auto auto;column-gap:clamp(16px,2.2vw,32px);align-items:center;padding:18px 14px;border-radius:16px;text-decoration:none;color:inherit;background:none;box-shadow:inset 0 -1px 0 var(--line);transition:background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.c:hover,.c:focus-visible{background:var(--raised);box-shadow:none}
+.c:active{background:color-mix(in srgb,var(--raised) 70%,var(--alt))}
+.c .k{grid-column:1;grid-row:1;font-size:13.5px;font-weight:600;line-height:1.35;color:var(--k)}
+.c .w{grid-column:1;grid-row:2;align-self:start;font-size:13px;color:var(--ink3);margin-top:2px}
+.c h3{grid-column:2;grid-row:1 / span 2;font-size:19px;font-weight:600;line-height:1.3;letter-spacing:-.01em;margin:0}
+.c .n{grid-column:4;grid-row:1;align-self:end;font-family:"Inter Display","Inter",sans-serif;font-weight:700;letter-spacing:-.025em;font-size:26px;line-height:1.1;margin:0;padding:0;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.c .cp{grid-column:4;grid-row:2;align-self:start;font-size:13px;line-height:1.35;color:var(--ink2);margin-top:4px;text-align:right}
+.c .go{grid-column:5;grid-row:1 / span 2;margin:0;font-size:15px;color:var(--link);font-weight:500;white-space:nowrap;transition:transform .3s var(--ease)}
 .c:hover .go{transform:translateX(4px)}
-.js .c.rv{transition:translate .45s var(--ease),scale .45s var(--ease),box-shadow .45s var(--ease),background-color .45s var(--ease),opacity .9s var(--ease),transform .9s var(--ease)}
-.c.wide{grid-column:span 2;grid-row:span 2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:stretch}
-.c.wide:hover,.c.wide:focus-visible{scale:1.015;translate:0 -10px}
+.js .c.rv{transition:background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.c.wide{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto;gap:clamp(20px,3vw,48px);padding:28px 14px 32px;align-items:start}
+.c.wide .go{margin-top:18px;align-self:flex-start}
+.c.wide .dst{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px;padding-top:24px}
+.c.wide .dst b{font-size:clamp(24px,2.2vw,30px)}
+.c.wide .dst span{display:block;line-height:1.4;margin-top:4px}
+@media(max-width:520px){.c.wide .dst{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.c.wide:hover,.c.wide:focus-visible{background:var(--raised);box-shadow:none}
 .c.wide .wt{display:flex;flex-direction:column}
 .c.wide h3{font-family:"Inter Display","Inter",sans-serif;font-size:clamp(24px,2.1vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .c.wide .ds{font-size:16px;line-height:1.5;color:var(--ink2);margin:14px 0 0}
 .c.wide .dst{display:grid;gap:14px;margin-top:auto;padding-top:24px}
 .c.wide .dst b{display:block;font-family:"Inter Display","Inter",sans-serif;font-weight:700;letter-spacing:-.03em;font-size:clamp(30px,2.6vw,38px);line-height:1;font-variant-numeric:tabular-nums}
 .c.wide .dst span{font-size:14px;color:var(--ink2)}
-.c.wide .viz{min-height:470px;border-radius:22px;background:light-dark(#f4f0fb,#1e1433);box-shadow:none}
-@media(max-width:1000px){.c.wide{grid-row:auto}}
-@media(max-width:700px){.c.wide{grid-column:auto;grid-template-columns:minmax(0,1fr)}}
+.c.wide .viz{min-height:490px;border-radius:18px;background:var(--raised);box-shadow:inset 0 0 0 1px var(--line)}
+.c.wide:hover .viz{background:var(--alt);box-shadow:none}
+
+@media(max-width:700px){.c.wide{grid-template-columns:minmax(0,1fr)}}
 /* ---- scroll-driven hero ---- */
 .hero{--hp:0}
 .hero .txt{opacity:calc(1 - var(--hp) * 1.15);translate:0 calc(var(--hp) * -56px)}
@@ -325,14 +332,12 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .hero .deep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#050a1c 0%,rgba(5,10,28,.55) 55%,transparent 100%);opacity:calc(var(--hp) * .6)}
 /* ---- 3D tilt and sheen on side-quest cards ---- */
 .c{--rx:0deg;--ry:0deg;--mx:50%;--my:50%}
-.js .c.rv.in.tilt{transform:perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;transition:transform .14s ease-out,translate .45s var(--ease),scale .45s var(--ease),box-shadow .45s var(--ease),background-color .45s var(--ease)}
-.c.tilt h3,.c.tilt .n,.c.tilt .sc{transform:translateZ(22px)}
-.c h3,.c .n,.c .sc{transition:transform .45s var(--ease)}
-.c::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s var(--ease);background:radial-gradient(380px circle at var(--mx) var(--my),light-dark(rgba(255,255,255,.75),rgba(255,255,255,.11)),transparent 48%)}
-.c.tilt::after{opacity:1}
+
+.c::after{display:none}
+
 /* ---- card micro-scenes ---- */
-.c .sc{margin-top:auto;padding-top:18px}
-.c .sc+.n{margin-top:0;padding-top:12px}
+.c .sc{grid-column:3;grid-row:1 / span 2;margin:0;padding:0}
+.c .sc+.n{margin:0;padding:0}
 .sc svg{display:block;width:100%;height:auto;aspect-ratio:240/84;overflow:visible}
 .sc .trk{fill:none;stroke:color-mix(in srgb,var(--ink3) 28%,transparent);stroke-width:5;stroke-linejoin:round}
 .sc .trkc{fill:none;stroke:color-mix(in srgb,var(--ink3) 55%,transparent);stroke-width:.8;stroke-dasharray:2 3}
@@ -370,11 +375,10 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .c.hide{display:none}
 .c.pop{animation:pop .45s var(--ease) both}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
-@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 <section class="sec alt" id="more"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">Side quests.</h2><p>Things I took on in my own time: a product I built for myself, proposals I wrote, data I wanted answers from, and finance models from my minor.</p></div>
+<div class="sh"><h2 class="dsp">Side quests</h2><p>Done in my own time: a product I built for myself, three product proposals, and nine analytics and finance projects.</p></div>
 <div class="seg rv" role="group" aria-label="Filter side quests">
 <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="case" aria-pressed="false">Product proposals</button><button type="button" data-f="data" aria-pressed="false">Analytics</button><button type="button" data-f="fin" aria-pressed="false">Finance</button>
 </div>
@@ -415,9 +419,9 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .dt{position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-size:12.5px;font-weight:600;white-space:nowrap;color:var(--ink2);transition:opacity .4s var(--ease)}
 .dt.inn{color:#fff;z-index:1}
 .js .tl:not(.in) .dt{opacity:0}
-.jobs{display:grid;gap:16px;margin-top:16px}
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(20px,4vw,64px);padding:clamp(24px,3vw,40px);border-radius:28px;background:var(--alt);transition:box-shadow .3s var(--ease)}
-.job.hl{box-shadow:0 0 0 2px var(--k)}
+.jobs{display:grid;gap:0;margin-top:28px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(20px,4vw,64px);padding:clamp(28px,3vw,40px) 0;border-radius:0;background:none;border-top:1px solid var(--line);transition:background-color .3s var(--ease)}
+.job.hl{background:color-mix(in srgb,var(--k) 5%,transparent)}
 .job .k{font-size:14px;font-weight:600;color:var(--k)}
 .job h3{font-family:"Inter Display","Inter",sans-serif;font-size:clamp(24px,2.2vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-top:8px}
 .job .m{font-size:15px;color:var(--ink3);margin:8px 0 0}
@@ -433,7 +437,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .js .job.open .jd{grid-template-rows:1fr}
 .jdi{overflow:hidden}
 .its{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:22px}
-.it{padding:20px 22px;border-radius:20px;background:var(--raised)}
+.it{padding:16px 0 0;border-radius:0;background:none;border-top:1px solid var(--line)}
 .it h4{font-size:17px;font-weight:600;line-height:1.3;margin:0 0 8px}
 .it h4 small{display:block;font-size:13px;font-weight:500;color:var(--ink3);margin-top:2px}
 .it p{font-size:15.5px;line-height:1.55;color:var(--ink2);margin:0}
@@ -443,7 +447,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @media(max-width:600px){.row,.yrs{grid-template-columns:minmax(0,1fr);gap:8px}.yrs>i{display:none}.dt{font-size:11.5px}}
 </style>
 <section class="sec" id="experience"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">Experience.</h2></div>
+<div class="sh"><h2 class="dsp">Experience</h2></div>
 <div class="tl rv" aria-label="Timeline, drawn to scale">
 <div class="yrs" aria-hidden="true"><i></i><div><span style="left:0">2025</span><span style="left:50%">2026</span></div></div>
 <button class="row" type="button" data-job="sarthi" style="--k:var(--sarthi2)" aria-label="BITS Sarthi, Strategy and Growth Lead, April 2025 to now. Open details"><span><b>BITS Sarthi</b><small>Strategy &amp; Growth Lead</small></span><span class="lane"><span class="span on" style="left:12.5%;width:87.5%"></span><em class="dt inn" style="left:calc(12.5% + 14px)">Apr 2025 – now</em></span></button>
@@ -451,15 +455,105 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <button class="row" type="button" data-job="pfm" style="--k:var(--pfm)" aria-label="Pocket FM, Growth Intern, July to December 2026. Open details"><span><b>Pocket FM</b><small>Growth Intern</small></span><span class="lane"><span class="span" style="left:75%;width:25%;transition-delay:.3s"></span><em class="dt" style="right:calc(25% + 10px)">Jul – Dec 2026</em></span></button>
 </div>
 <div class="jobs">
-<article class="job rv" id="job-pfm" style="--k:var(--pfm)"><div class="jh"><span class="k">Pre-placement offer</span><h3>Growth Intern, Pocket FM</h3><p class="m">Jul – Dec 2026 · Bengaluru · The world's largest audio series platform</p></div><div class="jb"><p class="sum">A growth role that often looked like technical product work. I built tools the team relied on, then took over writer acquisition for the US creator programme and turned one-off sends into a system that ops now runs.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-pfm"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-pfm"><div class="jdi"><div class="its"><div class="it"><h4>Writer acquisition over WhatsApp and push<small>Aug – Dec 2026</small></h4><p>Listeners in the US, Nigeria and other markets are invited to write their own stories through contests. I set up the WhatsApp and push channels: cohort rules by show, market and writer stage, pulls from Databricks for each campaign, filtering to fit the contest, and deduplication before every send, with prize money in the captions and creatives. Every campaign's data sits in one place, with a KPI dashboard cut by channel, locale and genre that the team uses as its reference. I trained the ops person who now runs the sends, then moved to channel planning with the team: in-app Billboards, the Discovery tab, in-stream ads, and finding good-quality Meta audiences rather than volume. My sends from 13 Aug to 2 Oct drew 316 attributed books from 241 writers; 176 published a first chapter. <a class="lnk" href="#writers">See the full project ›</a></p></div><div class="it"><h4>A blind test for AI generation models<small>Jul – Sep 2026</small></h4><p>Pocket FM was using several image and video generation models. My AVP and I built a site that shows creators unlabelled outputs side by side, collected 907 rankings from 144 reviewers across 19 briefs, and I turned the votes into a ranking. The top-ranked models came from a vendor we already worked with. My AVP presented the results to management and the BizFin team, and a new deal was signed with that vendor at a 70% lower rate than the previous one. <a class="lnk" href="#blind">See the full project ›</a></p></div><div class="it"><h4>Screenplay skill for AI video<small>Jul – Sep 2026</small></h4><p>The script-to-video pipeline needs the same character to look the same from shot to shot. I built the base skill that reads a full script and writes the shot list, tagging every character, location and object so each one resolves against the character canvas. The team integrated it into the pipeline; recorded timings showed about 50% less turnaround. <a class="lnk" href="#screenplay">See the full project ›</a></p></div><div class="it"><h4>Speech model evaluation</h4><p>Scouted more text-to-speech models, both API and open-weights, for an episode pipeline with one hard requirement: cloning a voice from reference audio. Recorded how many speakers each model supports, and ran a blind comparison of 5 speech models across 64 rankings.</p></div><div class="it"><h4>Platform migration and tooling</h4><p>Rebuilt the team's workflows and skills on a new production platform, which production now runs on. Built an image aspect-ratio conversion workflow with the platform developers, used by ad production teams for paid social, and worked on a team-wide edge-case sweep of an internal tool, routing bugs to the developers.</p></div></div></div></div></div></article>
-<article class="job rv" id="job-sarthi" style="--k:var(--sarthi)"><div class="jh"><span class="k">Early-stage EdTech venture</span><h3>Strategy &amp; Growth Lead, BITS Sarthi</h3><p class="m">Apr 2025 – now · Mentorship and a test series for BITSAT aspirants, run by BITSians</p></div><div class="jb"><p class="sum">I work on what we sell and how it's priced: the interviews behind our pricing, the cohort that replaced our mentorship, and the spec for bitssarthi.in.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-sarthi"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-sarthi"><div class="jdi"><div class="its"><div class="it"><h4>Pricing from 80+ conversations</h4><p>Interviewed 80+ students and parents, then set tiered pricing from what they told us; the tiers brought in ₹10L+ in one admissions cycle. Co-drove pricing for 3 nested mock-test plans, from ₹940 to ₹1,970, across 2 repricings in 30 days.</p></div><div class="it"><h4>Delta-20</h4><p>Helped redesign a ₹9,999 mentorship into Delta-20, a ₹14,999 BITSAT cohort capped at 20 students. All 20 seats filled. <a class="lnk" href="#sarthi">See the full project ›</a></p></div><div class="it"><h4>bitssarthi.in</h4><p>Co-defined the product with the founder: I wrote the spec, not the code, and it went live in under 2 weeks. Since launch I found too few hard questions for custom tests, so we dropped the difficulty choice and capped tests at 142 questions; traced iPad students wrongly flagged as leaving proctored tests and got the check fixed; and flagged broken maths in about 15% of question-bank items.</p></div></div></div></div></div></article>
-<article class="job rv" id="job-grasim" style="--k:var(--fin)"><div class="jh"><span class="k">Aditya Birla Group</span><h3>Research Intern, Grasim Industries</h3><p class="m">May – Jul 2025</p></div><div class="jb"><p class="sum">Process research for byproduct recovery: which crystalliser technology to scale with, and why the textbook answer didn't fit this site.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-grasim"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-grasim"><div class="jdi"><div class="its"><div class="it"><h4>Technology benchmark</h4><p>Benchmarked 3 crystalliser technologies on energy, capex, opex and recovery; the acid-based route ran 30–35% lower opex. Evaluated VAM crystallisers at an 85% electricity reduction and a 30–50% CO₂ decrease against conventional systems.</p></div><div class="it"><h4>The recommendation</h4><p>Recommended a hybrid design over the textbook pick, once the site's 55 MW captive power plant inverted the cost case.</p></div><div class="it"><h4>Scale-up</h4><p>Scoped byproduct recovery scale-up from 93K to 187K TPA under zero liquid discharge and CPCB clearance constraints.</p></div></div></div></div></div></article>
+<article class="job rv" id="job-pfm" style="--k:var(--pfm)"><div class="jh"><span class="k">Pre-placement offer</span><h3>Growth Intern, Pocket FM</h3><p class="m">Jul – Dec 2026 · Bengaluru · The world's largest audio series platform</p></div><div class="jb"><p class="sum">A growth role that often looked like technical product work. I built tools the team relied on, then took over writer acquisition for the US creator programme and turned one-off sends into a system that ops now runs.</p>
+<div class="gantt" style="--n:6" aria-label="Pocket FM workstreams, July to December 2026"><div class="gx"><span style="--at:0">Jul</span><span style="--at:1">Aug</span><span style="--at:2">Sep</span><span style="--at:3">Oct</span><span style="--at:4">Nov</span><span style="--at:5">Dec</span></div>
+<div class="gr"><span>Blind test</span><b><i style="--a:0;--b:3"></i></b></div>
+<div class="gr"><span>Screenplay skill</span><b><i style="--a:0;--b:3"></i></b></div>
+<div class="gr"><span>Writer acquisition</span><b><i style="--a:1;--b:6"></i></b></div></div><button class="more" type="button" aria-expanded="false" aria-controls="jd-pfm"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-pfm"><div class="jdi"><div class="its">
+<div class="it wide"><h4>Writer acquisition over WhatsApp and push<small>Aug – Dec 2026</small></h4>
+<ol class="flow" aria-label="How every campaign runs">
+<li><b>Cohort rules</b>by show, market and writer stage</li>
+<li><b>Databricks pull</b>for each campaign</li>
+<li><b>Filter</b>to fit the contest</li>
+<li><b>Deduplicate</b>before every send</li>
+<li><b>Send</b>WhatsApp and push, prize money in the creative</li>
+<li class="end"><b>KPI dashboard</b>by channel, locale and genre</li>
+</ol>
+<div class="b2s" aria-label="Results of my sends, 13 Aug to 2 Oct">
+<div class="b2 hi"><span>Books attributed</span><span class="tr"><i style="--w:100%"></i></span><b>316</b></div>
+<div class="b2"><span>Published a first chapter</span><span class="tr"><i style="--w:55.7%"></i></span><b>176</b></div>
+</div>
+<p class="cap">My sends, 13 Aug to 2 Oct: 316 books from 241 writers. I trained the ops person who now runs the sends, then moved to channel planning. <a class="lnk" href="#writers">Read the write-up</a></p></div>
+<div class="it wide"><h4>A blind test for AI generation models<small>Jul – Sep 2026</small></h4>
+<ol class="flow" aria-label="From blind votes to a new deal">
+<li><b>Several models</b>image and video generation in use</li>
+<li><b>Blind site</b>unlabelled outputs side by side</li>
+<li><b>907 rankings</b>144 creator reviewers, 19 briefs</li>
+<li><b>Ranking</b>top models from a vendor we already used</li>
+<li><b>AVP presents</b>to management and BizFin</li>
+<li class="end"><b>New deal</b>70% lower rate than the previous one</li>
+</ol>
+<div class="b2s" aria-label="Rate, previous deal indexed to 100">
+<div class="b2"><span>Previous deal</span><span class="tr"><i style="--w:100%"></i></span><b>100</b></div>
+<div class="b2 hi"><span>New deal</span><span class="tr"><i style="--w:30%"></i></span><b>30</b></div>
+</div>
+<p class="cap">Rate indexed to the previous deal. My AVP and I built the site; I turned the votes into the ranking. <a class="lnk" href="#blind">Read the write-up</a></p></div>
+<div class="it"><h4>Screenplay skill for AI video<small>Jul – Sep 2026</small></h4>
+<ol class="flow" aria-label="What the skill does">
+<li><b>Full script</b>read end to end</li>
+<li><b>Shot list</b>written by the skill</li>
+<li class="end"><b>Tagged</b>every character, location and object, matched to the character canvas</li>
+</ol>
+<div class="b2s" aria-label="Turnaround, recorded timings">
+<div class="b2"><span>Turnaround before</span><span class="tr"><i style="--w:100%"></i></span><b>100</b></div>
+<div class="b2 hi"><span>With the skill</span><span class="tr"><i style="--w:50%"></i></span><b>≈50</b></div>
+</div>
+<p class="cap">About 50% less turnaround in recorded timings, once the team built it into the pipeline. <a class="lnk" href="#screenplay">Read the write-up</a></p></div>
+<div class="it"><h4>Speech model evaluation</h4>
+<div class="strip"><div><b>5</b>speech models compared blind</div><div><b>64</b>blind rankings</div><div><b>1</b>hard requirement: clone a voice from reference audio</div></div>
+<p class="cap">API and open-weights models, with the number of speakers each supports recorded.</p></div>
+<div class="it wide"><h4>Platform migration and tooling</h4>
+<div class="strip"><div><b>Platform</b>rebuilt the team's workflows and skills on the new production platform, which production now runs on</div><div><b>Aspect ratios</b>image conversion workflow built with the platform developers, used by ad production for paid social</div><div><b>Edge cases</b>team-wide sweep of an internal tool, bugs routed to the developers</div></div></div>
+</div></div></div></div></article>
+<article class="job rv" id="job-sarthi" style="--k:var(--sarthi)"><div class="jh"><span class="k">Early-stage EdTech venture</span><h3>Strategy &amp; Growth Lead, BITS Sarthi</h3><p class="m">Apr 2025 – now · Mentorship and a test series for BITSAT aspirants, run by BITSians</p></div><div class="jb"><p class="sum">I work on what we sell and how it's priced: the interviews behind our pricing, the cohort that replaced our mentorship, and the spec for bitssarthi.in.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-sarthi"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-sarthi"><div class="jdi"><div class="its">
+<div class="it"><h4>Pricing from 80+ conversations</h4>
+<ol class="flow" aria-label="From interviews to revenue">
+<li><b>80+ interviews</b>students and parents</li>
+<li><b>Tiered pricing</b>set from what they told us</li>
+<li class="end"><b>₹10L+</b>in one admissions cycle</li>
+</ol>
+<div class="nest" aria-label="Three nested mock-test plans"><div><span><b>₹1,970</b> top plan</span><div><span>middle plan</span><div><span><b>₹940</b> entry plan</span></div></div></div></div>
+<p class="cap">Co-drove pricing for 3 nested mock-test plans, across 2 repricings in 30 days.</p></div>
+<div class="it"><h4>Delta-20</h4>
+<div class="ba"><div><small>Before</small><s>₹9,999</s><span>mentorship</span></div><i aria-hidden="true">→</i><div><small>After</small><b>₹14,999</b><span>cohort, capped at 20</span></div></div>
+<div class="dots" data-units="20" data-lit="20" aria-label="20 of 20 seats filled"></div>
+<p class="cap">All 20 seats filled. <a class="lnk" href="#sarthi">Read the write-up</a></p></div>
+<div class="it wide"><h4>bitssarthi.in</h4>
+<ol class="flow" aria-label="Spec to launch to fixes">
+<li><b>Spec</b>I wrote it with the founder; not the code</li>
+<li><b>Live</b>in under 2 weeks</li>
+<li class="end"><b>Fixes after launch</b>three issues I found and traced</li>
+</ol>
+<div class="fx">
+<div><b>Custom tests</b><span>too few hard questions, so the difficulty choice went and tests were capped at 142 questions</span></div>
+<div><b>Proctoring</b><span>iPad students wrongly flagged as leaving tests; traced and fixed</span></div>
+<div><b>Question bank</b><span>broken maths flagged in about 15% of items</span><div class="waf" data-units="100" data-lit="15" aria-label="About 15 in every 100 items"></div></div>
+</div></div>
+</div></div></div></div></article>
+<article class="job rv" id="job-grasim" style="--k:var(--fin)"><div class="jh"><span class="k">Aditya Birla Group</span><h3>Research Intern, Grasim Industries</h3><p class="m">May – Jul 2025</p></div><div class="jb"><p class="sum">Process research for byproduct recovery: which crystalliser technology to scale with, and why the textbook answer didn't fit this site.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-grasim"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-grasim"><div class="jdi"><div class="its">
+<div class="it wide"><h4>Technology benchmark</h4>
+<div class="b2s" aria-label="Against the comparison case, indexed to 100">
+<div class="b2 hi"><span>Opex, acid-based route</span><span class="tr"><i style="--w:65%"></i><i class="rg" style="--a:65%;--w:70%"></i></span><b>65–70</b></div>
+<div class="b2 hi"><span>Electricity, VAM crystalliser</span><span class="tr"><i style="--w:15%"></i></span><b>15</b></div>
+<div class="b2 hi"><span>CO₂, VAM crystalliser</span><span class="tr"><i style="--w:50%"></i><i class="rg" style="--a:50%;--w:70%"></i></span><b>50–70</b></div>
+</div>
+<p class="cap">Each bar against its comparison case, indexed to 100: opex against the other routes, electricity and CO₂ against conventional systems. Benchmarked 3 crystalliser technologies on energy, capex, opex and recovery.</p></div>
+<div class="it"><h4>The recommendation</h4>
+<div class="ba"><div><small>Considered</small><s>Textbook pick</s></div><i aria-hidden="true">→</i><div><small>Recommended</small><b>Hybrid design</b></div></div>
+<p class="cap">The site's 55 MW captive power plant inverted the cost case.</p></div>
+<div class="it"><h4>Scale-up</h4>
+<div class="b2s" aria-label="Byproduct recovery, tonnes per year">
+<div class="b2"><span>From</span><span class="tr"><i style="--w:49.7%"></i></span><b>93K TPA</b></div>
+<div class="b2 hi"><span>Scoped to</span><span class="tr"><i style="--w:100%"></i></span><b>187K TPA</b></div>
+</div>
+<p class="cap">Under zero liquid discharge and CPCB clearance constraints.</p></div>
+</div></div></div></div></article>
 </div>
 </div></section>
 
 <style>
-.por{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.pc{padding:28px;border-radius:28px;background:var(--raised)}
+.por{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px);margin-top:28px}
+.pc{padding:20px 0 0;border-radius:0;background:none;border-top:1px solid var(--line)}
 .pc .m{font-size:14px;color:var(--ink3)}
 .pc h3{font-size:20px;font-weight:600;line-height:1.25;margin:6px 0 4px}
 .pc .o{font-size:15px;color:var(--ink2);margin:0 0 16px}
@@ -469,7 +563,11 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @media(max-width:980px){.por{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec alt" id="leadership"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">Positions of responsibility.</h2><p>Student leadership at BITS Pilani, alongside coursework and internships.</p></div>
+<div class="sh"><h2 class="dsp">Positions of responsibility</h2></div>
+<div class="gantt ptl" style="--n:22" aria-label="Positions of responsibility, August 2024 to April 2026"><div class="gx"><span style="--at:0">Aug 2024</span><span style="--at:5">2025</span><span style="--at:17">2026</span></div>
+<div class="gr"><span>Students' Union</span><b><i style="--a:0;--b:10"></i></b></div>
+<div class="gr"><span>Peer Mentorship</span><b><i style="--a:12;--b:21"></i></b></div>
+<div class="gr"><span>Faculty Council</span><b><i style="--a:17;--b:21"></i></b></div></div>
 <div class="por">
 <div class="pc rv"><span class="m">Jan – Apr 2026</span><h3>Member, Student Faculty Council</h3><p class="o">BITS Pilani</p><div class="big" data-n="100" data-s="+">100+</div><p class="bl">students represented</p><p class="d">Represented students in faculty forums and carried curriculum and policy changes as written proposals.</p></div>
 <div class="pc rv"><span class="m">Aug 2025 – Apr 2026</span><h3>Executive Committee, Peer Mentorship Program</h3><p class="o">BITS Pilani</p><div class="big" data-n="150" data-s="+">150+</div><p class="bl">mentors coordinated</p><p class="d">Coordinated mentors and 15+ cross-discipline speakers for a talk series reaching 300+ students.</p></div>
@@ -478,12 +576,12 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 </div></section>
 
 <style>
-.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px}
 .cc.wide{grid-column:1 / -1}
-.cc.wide ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.cc.wide li{flex-direction:column;gap:6px;padding:14px;border:0;border-radius:16px;background:var(--raised)}
-.cc{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:26px;border-radius:28px;background:var(--alt)}
-.cc .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--raised);font-family:"Inter Display","Inter",sans-serif;font-weight:700;font-size:17px;color:var(--k);box-shadow:inset 0 0 0 1px var(--line)}
+.cc.wide ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px}
+.cc.wide li{flex-direction:column;gap:4px;padding:10px 0 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.cc{display:block;padding:20px 0 0;border-radius:0;background:none;border-top:1px solid var(--line)}
+.cc .ic{display:none}
 .cc h3{font-size:19px;font-weight:600;line-height:1.3}
 .cc .m{font-size:14px;color:var(--ink2);margin:4px 0 0}
 .cc ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
@@ -495,7 +593,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @media(max-width:480px){.cc{grid-template-columns:minmax(0,1fr)}.cc li{flex-direction:column;gap:2px}}
 </style>
 <section class="sec" id="credentials"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">Certifications.</h2><p>Courses I finished outside my degree.</p></div>
+<div class="sh"><h2 class="dsp">Certifications</h2></div>
 <div class="certs">
 <div class="cc wide rv" style="--k:var(--act)"><span class="ic">ML</span><div><h3>Machine Learning Specialization</h3><p class="m">DeepLearning.AI and Stanford University, on Coursera. Feb 2026, 3 courses.</p>
 <ul><li><span>Supervised Machine Learning: Regression and Classification</span><a class="lnk v" href="https://coursera.org/verify/P2I6U4R10YCG" target="_blank" rel="noopener">Verify ›</a></li>
@@ -512,8 +610,8 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 .kg h3{font-size:18px;font-weight:600;margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .chips li{padding:7px 13px;border-radius:999px;background:var(--alt);font-size:14px;line-height:1.3}
-.edu{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;margin-top:16px}
-.ed{padding:28px;border-radius:28px;background:var(--raised)}
+.edu{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px 48px;margin-top:44px}
+.ed{padding:20px 0 0;border-radius:0;background:none;border-top:1px solid var(--line)}
 .ed .m{font-size:14px;color:var(--ink3)}
 .ed h3{font-family:"Inter Display","Inter",sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em;margin:6px 0 4px}
 .ed .o{color:var(--ink2);margin:0 0 18px}
@@ -521,13 +619,61 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @media(max-width:900px){.kit,.edu{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec alt" id="toolkit"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">Toolkit and education.</h2><p>The methods and tools I use, and where I learned the foundations.</p></div>
-<div class="kit">
-<div class="kg rv"><h3>Product</h3><ul class="chips"><li>Problem framing</li><li>User research and interviews</li><li>Personas and journey maps</li><li>PRD writing</li><li>RICE prioritisation</li><li>Roadmap sequencing</li><li>North-star and guardrail metrics</li><li>Pricing and monetisation</li><li>TAM, SAM, SOM sizing</li><li>Go-to-market</li><li>Competitive benchmarking</li></ul></div>
-<div class="kg rv"><h3>Experimentation</h3><ul class="chips"><li>A/B test design</li><li>Power analysis and MDE</li><li>Sequential testing (O'Brien-Fleming)</li><li>Bayesian readouts</li><li>Heterogeneous treatment effects</li><li>Multiple-comparison correction</li><li>Causal inference</li></ul></div>
-<div class="kg rv"><h3>Analytics</h3><ul class="chips"><li>SQL: CTEs, window functions</li><li>Funnel and cohort analysis</li><li>Retention curves</li><li>RFM segmentation</li><li>AARRR metrics</li><li>Unit economics</li><li>Databricks</li><li>Amplitude</li><li>Mixpanel</li></ul></div>
-<div class="kg rv"><h3>AI, technical and finance</h3><ul class="chips"><li>LLM evaluation</li><li>Blind preference testing</li><li>Model selection</li><li>Python: pandas, NumPy, scikit-learn</li><li>Supabase and Postgres</li><li>React</li><li>Excel</li><li>Financial modelling</li><li>DCF and valuation</li><li>P&amp;L construction</li></ul></div>
-</div>
+<div class="sh"><h2 class="dsp">Toolkit and education</h2><p>Each dot is a project on this page where the skill does the work. Select one to open it.</p></div>
+<div class="mxw"><table class="mx"><thead><tr class="mxp"><th></th>
+<th scope="col" class="g0" style="--k:var(--pfm)" title="Pocket FM"><a href="#writers"><span>Writer acquisition</span></a></th>
+<th scope="col" class="" style="--k:var(--pfm)" title="Pocket FM"><a href="#blind"><span>Blind test</span></a></th>
+<th scope="col" class="g0" style="--k:var(--sarthi)" title="BITS Sarthi"><a href="#sarthi"><span>BITS Sarthi</span></a></th>
+<th scope="col" class="g0" style="--k:var(--drop)" title="Own product"><a href="#droplet"><span>Droplet</span></a></th>
+<th scope="col" class="g0" style="--k:var(--case)" title="Proposals"><a href="#plum"><span>Plum</span></a></th>
+<th scope="col" class="" style="--k:var(--case)" title="Proposals"><a href="#revolut"><span>Revolut</span></a></th>
+<th scope="col" class="" style="--k:var(--case)" title="Proposals"><a href="#zepto"><span>ZeptoHealth</span></a></th>
+<th scope="col" class="g0" style="--k:var(--f1)" title="Analytics"><a href="#f1"><span>F1 2026</span></a></th>
+<th scope="col" class="" style="--k:var(--data)" title="Analytics"><a href="#ab"><span>A/B engine</span></a></th>
+<th scope="col" class="" style="--k:var(--data)" title="Analytics"><a href="#lending"><span>Lending</span></a></th>
+<th scope="col" class="" style="--k:var(--data)" title="Analytics"><a href="#ecom"><span>E-commerce</span></a></th>
+<th scope="col" class="g0" style="--k:var(--fin)" title="Finance"><a href="#vol"><span>Volatility</span></a></th>
+<th scope="col" class="" style="--k:var(--fin)" title="Finance"><a href="#mna"><span>M&A DCF</span></a></th>
+<th scope="col" class="" style="--k:var(--fin)" title="Finance"><a href="#ppl"><span>Paradeep</span></a></th>
+</tr></thead>
+<tbody><tr class="mxh"><th colspan="15" scope="rowgroup">Product</th></tr>
+<tr><th scope="row">Problem framing</th><td class="g0"><a class="d" href="#writers" style="--k:var(--pfm)" aria-label="Problem framing: Writer acquisition"></a></td><td class=""><a class="d" href="#blind" style="--k:var(--pfm)" aria-label="Problem framing: Blind test"></a></td><td class="g0"></td><td class="g0"><a class="d" href="#droplet" style="--k:var(--drop)" aria-label="Problem framing: Droplet"></a></td><td class="g0"><a class="d" href="#plum" style="--k:var(--case)" aria-label="Problem framing: Plum"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">User research and interviews</th><td class="g0"></td><td class=""></td><td class="g0"><a class="d" href="#sarthi" style="--k:var(--sarthi)" aria-label="User research and interviews: BITS Sarthi"></a></td><td class="g0"></td><td class="g0"><a class="d" href="#plum" style="--k:var(--case)" aria-label="User research and interviews: Plum"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Personas and journey maps</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"><a class="d" href="#plum" style="--k:var(--case)" aria-label="Personas and journey maps: Plum"></a></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="Personas and journey maps: Revolut"></a></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">PRD writing</th><td class="g0"></td><td class=""></td><td class="g0"><a class="d" href="#sarthi" style="--k:var(--sarthi)" aria-label="PRD writing: BITS Sarthi"></a></td><td class="g0"><a class="d" href="#droplet" style="--k:var(--drop)" aria-label="PRD writing: Droplet"></a></td><td class="g0"><a class="d" href="#plum" style="--k:var(--case)" aria-label="PRD writing: Plum"></a></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="PRD writing: Revolut"></a></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">RICE prioritisation</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"><a class="d" href="#plum" style="--k:var(--case)" aria-label="RICE prioritisation: Plum"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Roadmap sequencing</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="Roadmap sequencing: Revolut"></a></td><td class=""><a class="d" href="#zepto" style="--k:var(--case)" aria-label="Roadmap sequencing: ZeptoHealth"></a></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">North-star metrics</th><td class="g0"><a class="d" href="#writers" style="--k:var(--pfm)" aria-label="North-star metrics: Writer acquisition"></a></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Pricing and monetisation</th><td class="g0"></td><td class=""></td><td class="g0"><a class="d" href="#sarthi" style="--k:var(--sarthi)" aria-label="Pricing and monetisation: BITS Sarthi"></a></td><td class="g0"></td><td class="g0"></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="Pricing and monetisation: Revolut"></a></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""><a class="d" href="#lending" style="--k:var(--data)" aria-label="Pricing and monetisation: Lending"></a></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Go-to-market</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="Go-to-market: Revolut"></a></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Competitive benchmarking</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="Competitive benchmarking: Revolut"></a></td><td class=""><a class="d" href="#zepto" style="--k:var(--case)" aria-label="Competitive benchmarking: ZeptoHealth"></a></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+</tbody>
+<tbody><tr class="mxh"><th colspan="15" scope="rowgroup">Experimentation</th></tr>
+<tr><th scope="row">A/B test design</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#ab" style="--k:var(--data)" aria-label="A/B test design: A/B engine"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Power analysis and MDE</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#ab" style="--k:var(--data)" aria-label="Power analysis and MDE: A/B engine"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Sequential testing (O'Brien-Fleming)</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#ab" style="--k:var(--data)" aria-label="Sequential testing (O'Brien-Fleming): A/B engine"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Bayesian readouts</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#ab" style="--k:var(--data)" aria-label="Bayesian readouts: A/B engine"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Multiple-comparison correction</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#ab" style="--k:var(--data)" aria-label="Multiple-comparison correction: A/B engine"></a></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+</tbody>
+<tbody><tr class="mxh"><th colspan="15" scope="rowgroup">Analytics</th></tr>
+<tr><th scope="row">SQL: CTEs, window functions</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""><a class="d" href="#lending" style="--k:var(--data)" aria-label="SQL: CTEs, window functions: Lending"></a></td><td class=""><a class="d" href="#ecom" style="--k:var(--data)" aria-label="SQL: CTEs, window functions: E-commerce"></a></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Funnel and cohort analysis</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""><a class="d" href="#lending" style="--k:var(--data)" aria-label="Funnel and cohort analysis: Lending"></a></td><td class=""><a class="d" href="#ecom" style="--k:var(--data)" aria-label="Funnel and cohort analysis: E-commerce"></a></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Retention curves</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""><a class="d" href="#ecom" style="--k:var(--data)" aria-label="Retention curves: E-commerce"></a></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">RFM segmentation</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""><a class="d" href="#ecom" style="--k:var(--data)" aria-label="RFM segmentation: E-commerce"></a></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Unit economics</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""><a class="d" href="#zepto" style="--k:var(--case)" aria-label="Unit economics: ZeptoHealth"></a></td><td class="g0"></td><td class=""></td><td class=""><a class="d" href="#lending" style="--k:var(--data)" aria-label="Unit economics: Lending"></a></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Databricks</th><td class="g0"><a class="d" href="#writers" style="--k:var(--pfm)" aria-label="Databricks: Writer acquisition"></a></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+</tbody>
+<tbody><tr class="mxh"><th colspan="15" scope="rowgroup">AI, technical and finance</th></tr>
+<tr><th scope="row">LLM evaluation</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"><a class="d" href="#f1" style="--k:var(--f1)" aria-label="LLM evaluation: F1 2026"></a></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Blind preference testing</th><td class="g0"></td><td class=""><a class="d" href="#blind" style="--k:var(--pfm)" aria-label="Blind preference testing: Blind test"></a></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Model selection</th><td class="g0"></td><td class=""><a class="d" href="#blind" style="--k:var(--pfm)" aria-label="Model selection: Blind test"></a></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"><a class="d" href="#vol" style="--k:var(--fin)" aria-label="Model selection: Volatility"></a></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Python</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""><a class="d" href="#ecom" style="--k:var(--data)" aria-label="Python: E-commerce"></a></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Supabase and Postgres</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"><a class="d" href="#droplet" style="--k:var(--drop)" aria-label="Supabase and Postgres: Droplet"></a></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+<tr><th scope="row">Financial modelling</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""><a class="d" href="#revolut" style="--k:var(--case)" aria-label="Financial modelling: Revolut"></a></td><td class=""><a class="d" href="#zepto" style="--k:var(--case)" aria-label="Financial modelling: ZeptoHealth"></a></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#mna" style="--k:var(--fin)" aria-label="Financial modelling: M&A DCF"></a></td><td class=""><a class="d" href="#ppl" style="--k:var(--fin)" aria-label="Financial modelling: Paradeep"></a></td></tr>
+<tr><th scope="row">DCF and valuation</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""><a class="d" href="#mna" style="--k:var(--fin)" aria-label="DCF and valuation: M&A DCF"></a></td><td class=""><a class="d" href="#ppl" style="--k:var(--fin)" aria-label="DCF and valuation: Paradeep"></a></td></tr>
+<tr><th scope="row">P&L construction</th><td class="g0"></td><td class=""></td><td class="g0"></td><td class="g0"></td><td class="g0"></td><td class=""></td><td class=""><a class="d" href="#zepto" style="--k:var(--case)" aria-label="P&L construction: ZeptoHealth"></a></td><td class="g0"></td><td class=""></td><td class=""></td><td class=""></td><td class="g0"></td><td class=""></td><td class=""></td></tr>
+</tbody>
+</table></div><p class="also"><b>Also in my toolkit:</b> TAM, SAM, SOM sizing, guardrail metrics, heterogeneous treatment effects, causal inference, AARRR metrics, Amplitude, Mixpanel, React, Excel, pandas, NumPy and scikit-learn.</p>
 <div class="edu">
 <div class="ed rv"><span class="m">2022 – 2027</span><h3>BITS Pilani, Pilani campus</h3><p class="o">B.E. Chemical Engineering, Minor in Finance</p>
 <h4>Finance coursework</h4><ul class="chips"><li>Business Analysis and Valuation</li><li>Security Analysis and Portfolio Management</li><li>Corporate Finance</li><li>Derivatives and Risk Management</li><li>Financial Risk Analysis</li><li>Finance and Accounting</li></ul>
@@ -538,39 +684,39 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 
 <style>
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,96px);align-items:start}
-.about .say.lead{font-size:clamp(28px,3.4vw,46px);line-height:1.18;color:var(--ink2)}
+.about .say.lead{font-size:clamp(28px,3.2vw,42px);line-height:1.2;color:var(--ink)}
 @media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}}
 .say{font-family:"Inter Display","Inter",sans-serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(24px,2.6vw,34px);line-height:1.32;color:var(--ink2);margin:0}
-.say b{color:var(--ink);font-weight:600}
+.say b{color:inherit;font-weight:inherit}
 .say a{color:var(--link);text-decoration:none}
 .say a:hover{text-decoration:underline;text-underline-offset:4px}
 
 .otc{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--ink2);margin:28px 0 0}
 .otc b{color:var(--ink);font-weight:600}
 </style>
-<section class="sec alt" id="about"><div class="wrap">
-<div class="sh rv"><h2 class="dsp">A little about me.</h2></div>
+<section class="sec" id="about"><div class="wrap">
+<div class="sh"><h2 class="dsp">A little about me</h2></div>
 <div class="about">
-<p class="say lead rv">Chemical engineering drilled one rule into me: <b>everything that goes in has to come out somewhere.</b> Turns out that's also the first rule of a funnel.</p>
-<div><p class="say rv">Most of what I know about product came from building things: <b>a finance app</b> because three others failed me, <b>a blind test</b> because a vendor choice needed evidence, and <b>an F1 analysis</b> because I wanted to know if the 2026 cars really are slower. <a href="#f1">They are, by 1.7% a lap.</a></p>
+<p class="say lead">Chemical engineering starts with a mass balance: whatever goes in has to come out somewhere. A funnel is the same equation, with users in place of kilograms.</p>
+<div><p class="say">Most of what I know about product I learned by building. I made Droplet after three finance apps failed me. The F1 analysis started because I wanted to know whether the 2026 cars really are slower. <a href="#f1">They are, by 1.7% a lap.</a></p>
 <p class="otc rv"><b>Off the clock:</b> Formula 1 (enough that it became a data project), FC Barcelona, and more geopolitics than is healthy.</p></div>
 </div>
 </div></section>
 
 <style>
-.talk{text-align:center}
-.talk h2{font-size:clamp(48px,8vw,88px);font-weight:700}
-.talk p{font-size:clamp(19px,2vw,22px);color:var(--ink2);margin:16px auto 0;max-width:30em}
-.talk .mail{display:inline-block;margin-top:28px;padding:6px 4px;border:0;background:none;cursor:pointer;font-family:"Inter Display","Inter",sans-serif;font-weight:600;font-size:clamp(22px,3vw,34px);letter-spacing:-.01em;color:var(--ink);overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--link) 45%,transparent);text-decoration-thickness:2px;text-underline-offset:8px;transition:color .2s var(--ease),text-decoration-color .2s var(--ease)}
+.talk{text-align:left}
+
+.talk p{font-size:clamp(19px,2vw,22px);color:var(--ink2);margin:0;max-width:34em}
+.talk .mail{display:inline-block;margin-top:20px;padding:4px 0;border:0;background:none;cursor:pointer;font-family:"Inter Display","Inter",sans-serif;font-weight:600;font-size:clamp(24px,3vw,36px);letter-spacing:-.01em;color:var(--ink);overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--link) 45%,transparent);text-decoration-thickness:2px;text-underline-offset:8px;transition:color .2s var(--ease),text-decoration-color .2s var(--ease)}
 .talk .mail:hover{color:var(--link);text-decoration-color:var(--link)}
 
-.talk .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+.talk .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .copied{display:block;min-height:1.5em;margin-top:12px;font-size:15px;color:var(--ink2)}
 footer{border-top:1px solid var(--line);padding:22px 0 36px;font-size:13px;color:var(--ink3)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </style>
-<section class="sec talk" id="contact"><div class="wrap">
-<h2 class="dsp rv">Let's talk.</h2>
+<section class="sec alt talk" id="contact"><div class="wrap">
+<div class="sh"><h2 class="dsp">Contact</h2></div>
 <p class="rv">I'm looking for product and growth roles from mid-2027. Happy to walk through any of the work on this page.</p>
 <div class="rv"><button class="mail" id="mail" type="button" aria-describedby="copied">itssaranshyadav@gmail.com</button></div>
 <div class="acts rv"><a class="btn ghost" href="https://linkedin.com/in/saranshyadav2004" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/itssaranshyadav" target="_blank" rel="noopener">GitHub</a></div>
@@ -579,11 +725,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <footer><div class="wrap"><span>Saransh Yadav, December 2026.</span><span>Self-directed proposals were researched and written on my own; nothing in them was built or launched.</span></div></footer>
 
 <style>
-.scrim{--gap:clamp(12px,2.4vw,36px);position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.32);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;padding:var(--gap);animation:fade .25s ease}
+.scrim{--gap:clamp(12px,2.4vw,36px);position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.5);display:flex;padding:var(--gap);animation:fade .25s ease}
 @keyframes fade{from{opacity:0}}
 .scrim[hidden]{display:none}
 .sheet:focus{outline:none}
-.sheet{position:relative;flex:1;display:flex;min-width:0;min-height:0;background:var(--raised);border-radius:28px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.45);animation:pop2 .32s var(--ease)}
+.sheet{position:relative;flex:1;display:flex;min-width:0;min-height:0;background:var(--raised);border-radius:18px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.45);animation:pop2 .32s var(--ease)}
 @keyframes pop2{from{opacity:0;transform:scale(.97)}}
 .sheet-in{flex:1;min-width:0;overflow-y:auto;overscroll-behavior:contain;margin:18px 6px 18px 0;padding:clamp(20px,3vw,46px) clamp(18px,3.4vw,58px) 40px;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 28%,transparent) transparent}
 .sheet-in::-webkit-scrollbar{width:8px}.sheet-in::-webkit-scrollbar-track{background:transparent}.sheet-in::-webkit-scrollbar-thumb{border-radius:8px;background:color-mix(in srgb,var(--ink) 28%,transparent)}
@@ -617,11 +763,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .case a:hover{text-decoration:underline}
 .note{padding:16px 18px;border-radius:18px;background:color-mix(in srgb,var(--case) 9%,var(--raised));margin:18px 0 4px;color:var(--ink2)}
 .note b{color:var(--ink)}
-.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin:16px 0 8px}
-.st{padding:16px;border-radius:18px;background:var(--alt);font-size:14px;color:var(--ink2);line-height:1.4}
-.st b{display:block;color:var(--ink);font-size:16px;font-weight:600;margin-bottom:4px}
-.st.end{background:var(--c);color:rgba(255,255,255,.85)}
-.st.end b{color:#fff}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:14px 8px;margin:18px 0 8px}
+.st{position:relative;padding:14px 6px 0 0;border-radius:0;background:none;border-top:2px solid color-mix(in srgb,var(--c) 30%,var(--line));font-size:14px;color:var(--ink2);line-height:1.4}
+.st::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:color-mix(in srgb,var(--c) 40%,var(--line))}
+.st b{display:block;color:var(--ink);font-size:15px;font-weight:600;margin-bottom:2px}
+.st.end{background:none;color:var(--ink2);border-top-color:var(--c)}
+.st.end::before{background:var(--c)}
+.st.end b{color:var(--c)}
 .case .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:16px 0}
 .tile{padding:18px;border-radius:18px;background:var(--alt);color:var(--ink2);font-size:14px;line-height:1.4}
 .tile b{display:block;font-family:"Inter Display","Inter",sans-serif;font-weight:700;letter-spacing:-.03em;font-size:34px;color:var(--ink);line-height:1.05;margin-bottom:6px;font-variant-numeric:tabular-nums}
@@ -638,6 +786,90 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-weight:600;color:var(--ink3);font-size:13px}
 @media(max-width:600px){.bar{grid-template-columns:minmax(0,7em) minmax(0,1fr) 3.8em;font-size:14px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--ink3);font-size:13px}}
+
+/* figures in the experience details and leadership */
+.its{grid-template-columns:repeat(2,minmax(0,1fr))}
+.it.wide{grid-column:1 / -1}
+.it .cap{font-size:14px;line-height:1.5;color:var(--ink2);margin:14px 0 0}
+.flow{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:14px 8px}
+.flow li{position:relative;padding:14px 6px 0 0;border-top:2px solid color-mix(in srgb,var(--k) 30%,var(--line));font-size:12.5px;line-height:1.4;color:var(--ink2)}
+.flow li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:color-mix(in srgb,var(--k) 40%,var(--line))}
+.flow li b{display:block;font-size:14px;font-weight:600;line-height:1.3;color:var(--ink);margin-bottom:2px}
+.flow li.end{border-top-color:var(--k)}
+.flow li.end::before{background:var(--k)}
+.flow li.end b{color:var(--k)}
+.b2s{display:grid;gap:8px;margin:18px 0 0}
+.b2{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) minmax(4.2em,auto);gap:12px;align-items:center;font-size:13.5px;color:var(--ink2)}
+.b2 .tr{position:relative;height:10px;border-radius:2px;background:color-mix(in srgb,var(--line) 55%,transparent)}
+.b2 .tr i{position:absolute;left:0;top:0;bottom:0;width:var(--w);border-radius:2px;background:color-mix(in srgb,var(--ink3) 45%,transparent)}
+.b2.hi .tr i{background:var(--k)}
+.b2 .tr i.rg{left:var(--a);width:calc(var(--w) - var(--a));opacity:.4;border-radius:0 2px 2px 0}
+.b2 b{font-weight:600;color:var(--ink);text-align:right;white-space:nowrap}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 20px;margin:14px 0 0}
+.strip div{padding-top:10px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.strip b{display:block;font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.2;color:var(--ink);margin-bottom:2px}
+.nest{margin:16px 0 0;max-width:340px}
+.nest div{border:1.5px solid color-mix(in srgb,var(--k) 45%,var(--line));border-radius:6px;padding:8px 10px 10px}
+.nest div div{margin-top:8px}
+.nest span{display:block;font-size:12.5px;color:var(--ink2)}
+.nest b{font-size:15px;font-weight:700;color:var(--ink)}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin:16px 0 0}
+.ba>div{padding-top:10px;border-top:1px solid var(--line)}
+.ba small{display:block;font-size:12px;color:var(--ink3)}
+.ba s,.ba b{display:block;font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.ba s{color:var(--ink3);font-weight:600}
+.ba b{color:var(--k)}
+.ba span{display:block;font-size:13px;color:var(--ink2)}
+.ba>i{font-style:normal;color:var(--ink3);font-size:18px}
+.dots,.waf{display:grid;gap:3px;margin:16px 0 0}
+.dots{grid-template-columns:repeat(20,9px)}
+.waf{grid-template-columns:repeat(20,7px);margin-top:10px}
+.dots i,.waf i{aspect-ratio:1;border-radius:50%;background:color-mix(in srgb,var(--ink3) 22%,transparent)}
+.waf i{border-radius:1px}
+.dots i.on,.waf i.on{background:var(--k)}
+.fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;margin:16px 0 0}
+.fx>div{padding-top:10px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.fx b{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.pc .dots{grid-template-columns:repeat(25,6px);gap:3px;margin:12px 0 4px}
+.pc .dots i.on{background:color-mix(in srgb,var(--ink) 50%,transparent)}
+@media(max-width:1100px){.its{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.b2{grid-template-columns:minmax(0,1fr) minmax(3.6em,auto);row-gap:4px}.b2 .tr{grid-column:1 / -1;grid-row:2}.fx{grid-template-columns:minmax(0,1fr)}.pc .dots{grid-template-columns:repeat(25,5px);gap:2px}}
+
+.sc .trkbg{fill:color-mix(in srgb,var(--ink3) 14%,transparent)}
+.p2w{display:grid;gap:6px;margin:18px 0 0}
+.p2w .tr{position:relative;height:10px;border-radius:2px;background:color-mix(in srgb,var(--k) 18%,var(--line))}
+.p2w .tr i{position:absolute;left:0;top:0;bottom:0;width:55.7%;border-radius:2px;background:var(--k)}
+.p2w .pl{font-size:13px;color:var(--ink2)}
+.gantt{display:grid;gap:7px;margin:22px 0 0;--lw:9.5em}
+.gx{position:relative;height:16px;margin-left:var(--lw);font-size:11.5px;color:var(--ink3)}
+.gx span{position:absolute;top:0;left:calc(var(--at) / var(--n) * 100%);white-space:nowrap}
+.gr{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);align-items:center;font-size:13px;color:var(--ink2)}
+.gr b{position:relative;height:12px;border-radius:2px;background:color-mix(in srgb,var(--line) 50%,transparent)}
+.gr i{position:absolute;top:0;bottom:0;left:calc(var(--a) / var(--n) * 100%);width:calc((var(--b) - var(--a)) / var(--n) * 100%);border-radius:2px;background:var(--k)}
+.ptl{--k:var(--ink3);--lw:10em;max-width:760px}
+.mxw{overflow-x:auto;scrollbar-width:thin}
+.mx{border-collapse:collapse;width:auto;font-size:14px}
+.mx td{width:34px;min-width:34px}
+.mx .g0{border-left:1px solid var(--line)}
+.mx th,.mx td{padding:0;text-align:left;font-weight:400}
+.mxp th{height:112px;vertical-align:bottom;padding:6px 0}
+.mxp th a{display:block;text-decoration:none;color:var(--k);font-weight:600;font-size:12.5px;writing-mode:vertical-rl;transform:rotate(180deg);margin:0 auto;white-space:nowrap}
+.mxp th a:hover{text-decoration:underline}
+.mxh th{padding:18px 0 6px;font-size:13px;font-weight:600;color:var(--ink)}
+.mx tbody tr:not(.mxh){border-top:1px solid var(--line)}
+.mx tbody tr:not(.mxh) th{padding:7px 28px 7px 0;color:var(--ink2);white-space:nowrap}
+.mx tbody tr:not(.mxh):hover{background:var(--raised)}
+.mx td{text-align:center;vertical-align:middle}
+.mx .d{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--k);transition:transform .15s var(--ease)}
+.mx .d:hover,.mx .d:focus-visible{transform:scale(1.35)}
+.also{margin:20px 0 0;font-size:15px;line-height:1.55;color:var(--ink2);max-width:52em}
+.also b{color:var(--ink);font-weight:600}
+.ed .chips{display:block;font-size:15px;line-height:1.6;color:var(--ink2)}
+.ed .chips li{display:inline;padding:0;background:none;border-radius:0;font-size:inherit}
+.ed .chips li:not(:last-child)::after{content:", "}
+@media(max-width:980px){.por{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.c{grid-template-columns:minmax(0,1fr) auto;row-gap:4px;padding:16px 6px}.c .k{grid-column:1;grid-row:1}.c .w{grid-column:2;grid-row:1;text-align:right;margin:0;align-self:center}.c h3{grid-column:1 / -1;grid-row:2}.c .sc{grid-column:1 / -1;grid-row:3;max-width:320px;margin-top:6px}.c .n{grid-column:1;grid-row:4;text-align:left}.c .cp{grid-column:1;grid-row:5;text-align:left}.c .go{grid-column:2;grid-row:4 / span 2;align-self:center}}
+@media(max-width:600px){.gantt{--lw:7.6em}.gr{font-size:12px}.ptl{--lw:8.4em}}
 </style>
 <div class="scrim" id="scrim" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Project details" tabindex="-1"><button class="x" id="close" type="button" aria-label="Close">×</button><div class="sheet-in" id="sheet-in"><div id="sheet-body"></div></div></div></div>
 
@@ -925,6 +1157,14 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
 
   /* ---------- scroll progress: 0 when an element's top sits at a*viewport, 1 at b*viewport ---------- */
   const clamp01 = (v) => v < 0 ? 0 : v > 1 ? 1 : v;
+
+  /* ---------- dot and grid figures ---------- */
+  document.querySelectorAll('.dots[data-units], .waf[data-units]').forEach(el => {
+    const n = +el.dataset.units, on = +(el.dataset.lit || n); let h = '';
+    for (let i = 0; i < n; i++) h += i < on ? '<i class="on"></i>' : '<i></i>';
+    el.innerHTML = h; el.setAttribute('role', 'img');
+  });
+
   const scrubs = [];
   const scrub = (el, fn, a = 0.9, b = 0.3) => { if (!el) return; if (reduce) { fn(1); return; } scrubs.push({ el, fn, a, b, last: -1 }); };
   let sq = 0;
@@ -1272,20 +1512,6 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
     measure(); if (document.fonts) document.fonts.ready.then(measure);
   })();
 
-  /* ---------- side-quest cards tilt toward the cursor ---------- */
-  if (!reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('#grid .c').forEach(c => {
-      const max = c.classList.contains('wide') ? 4 : 9;
-      c.addEventListener('pointermove', (e) => {
-        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-        c.style.setProperty('--rx', ((0.5 - y) * max).toFixed(2) + 'deg'); c.style.setProperty('--ry', ((x - 0.5) * max).toFixed(2) + 'deg');
-        c.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--my', (y * 100).toFixed(1) + '%');
-        c.classList.add('tilt');
-      });
-      c.addEventListener('pointerleave', () => { c.classList.remove('tilt'); c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); });
-    });
-  }
-
   /* ---------- side-quest micro-scenes ---------- */
   {
     const NS = 'http://www.w3.org/2000/svg', W = 240, H = 84;
@@ -1294,6 +1520,19 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
     const rng = (seed) => () => (seed = seed * 16807 % 2147483647) / 2147483647;
     const pts = (a) => a.map(q => q[0].toFixed(1) + ',' + q[1].toFixed(1)).join(' ');
     const ease = (x) => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+    const hbars = (g, rows, o) => {
+      const { max, x0, w, top, gap, bh } = o;
+      if (o.cap) txt(g, 0, 11, o.cap);
+      const els = rows.map((r, i) => {
+        const y = top + i * gap;
+        txt(g, x0 - 6, y + bh - 1, r[0], 'tx', 'end');
+        mk(g, 'rect', { x: x0, y, width: w, height: bh, rx: 2, class: 'trkbg' });
+        const b = mk(g, 'rect', { x: x0, y, width: 0, height: bh, rx: 2, class: r[3] ? 'barh' : 'bar' });
+        txt(g, x0 + w + 6, y + bh - 1, r[2], r[3] ? 'txk' : 'tx');
+        return [b, r[1] / max * w];
+      });
+      return (t) => els.forEach(([b, W], i) => b.setAttribute('width', (W * ease((t - i * 0.12) / 1)).toFixed(1)));
+    };
     const S = {
       f1(g) {
         // Spa-Francorchamps, traced from Wikimedia Commons 'Spa-Francorchamps of Belgium.svg' (CC BY-SA 3.0), run clockwise from the start line
@@ -1305,104 +1544,51 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
         return (t) => { const T = t % 44, lap = 3.4; put(a, T / lap); put(b, T / (lap * 1.017)); };
       },
       plum(g) {
-        const miss = [2, 5, 8], slots = [];
-        for (let i = 0; i < 10; i++) slots.push(mk(g, 'rect', { x: 6 + i * 23, y: 20, width: 16, height: 34, rx: 4 }));
-        const ring = mk(g, 'circle', { cx: 0, cy: 37, r: 0, class: 'ring' });
-        txt(g, 6, 76, 'Reminders fill the gaps');
-        return (t) => {
-          const T = t % 7.5;
-          slots.forEach((r, i) => { const k = miss.indexOf(i); r.setAttribute('class', k < 0 || T > 1.4 + k * 1.5 ? 'slot' : 'slot0'); });
-          const k = Math.floor((T - 0.5) / 1.5), lo = (T - 0.5) - k * 1.5;
-          if (k >= 0 && k < 3 && lo < 1) { ring.setAttribute('cx', 14 + miss[k] * 23); ring.setAttribute('r', 6 + lo * 20); ring.style.opacity = 1 - lo; } else ring.style.opacity = 0;
-        };
+        // RICE scores from the write-up; Time Tracker was proposed first
+        return hbars(g, [['Time Tracker', 15300, '15,300', 1], ['Plum Score', 10688, '10,688'], ['Reminders', 10200, '10,200'], ['Info and filters', 8400, '8,400'], ['Rescheduling', 6000, '6,000']], { max: 15300, x0: 84, w: 112, top: 3, gap: 16.4, bh: 8 });
       },
       revolut(g) {
-        const lanes = [{ y: 30, drop: 0.32, lab: 'Bank card: 3–5% FX markup', cls: 'dm' }, { y: 66, drop: 0.06, lab: 'Revolut: 0–1.5%', cls: 'dot' }];
-        const coins = [];
-        lanes.forEach((l, li) => {
-          mk(g, 'line', { x1: 0, y1: l.y, x2: 232, y2: l.y, class: 'base' }); txt(g, 0, l.y - 8, l.lab, li ? 'txk' : 'tx');
-          mk(g, 'line', { x1: 130, y1: l.y - 5, x2: 130, y2: l.y + 5, class: 'base' });
-          for (let i = 0; i < 8; i++) coins.push({ l, i, c: mk(g, 'circle', { r: 3, class: l.cls }) });
-        });
-        return (t) => {
-          for (const k of coins) {
-            const ph = t * 0.22 + k.i / 8, cyc = Math.floor(ph), x = (ph - cyc) * 232;
-            const h = ((cyc * 7 + k.i * 13 + (k.l.y > 40 ? 5 : 0)) * 2654435761 % 1000) / 1000;
-            let y = k.l.y, o = 1;
-            if (h < k.l.drop && x > 130) { y += (x - 130) * 0.35; o = Math.max(0, 1 - (x - 130) / 60); }
-            k.c.setAttribute('cx', x); k.c.setAttribute('cy', y); k.c.style.opacity = o;
-          }
-        };
+        const X = (v) => 10 + v / 1800 * 220;
+        txt(g, 0, 11, 'Year-3 revenue, ₹ Cr, sensitivity range');
+        mk(g, 'line', { x1: X(0), y1: 50, x2: X(1800), y2: 50, class: 'base' });
+        const band = mk(g, 'rect', { x: X(800), y: 44, width: 0, height: 12, rx: 2, class: 'bar' });
+        mk(g, 'line', { x1: X(800), y1: 36, x2: X(800), y2: 62, class: 'hi' }); mk(g, 'circle', { cx: X(800), cy: 50, r: 4, class: 'dot' });
+        txt(g, X(800), 31, 'Base case 800', 'txk', 'middle');
+        const lo = txt(g, X(360), 75, '360', 'tx', 'middle'), hi = txt(g, X(1680), 75, '1,680', 'tx', 'middle');
+        return (t) => { const k = ease(t / 1.2), a = X(800) - (X(800) - X(360)) * k, b = X(800) + (X(1680) - X(800)) * k; band.setAttribute('x', a.toFixed(1)); band.setAttribute('width', (b - a).toFixed(1)); lo.style.opacity = hi.style.opacity = k; };
       },
       zepto(g) {
-        for (let x = 4; x < W; x += 16) for (let y = 6; y < H; y += 16) mk(g, 'circle', { cx: x, cy: y, r: 0.9, class: 'gd' });
-        mk(g, 'circle', { cx: 120, cy: 42, r: 34, class: 'base dash' });
-        mk(g, 'rect', { x: 114, y: 36, width: 12, height: 12, rx: 3, class: 'barh' });
-        const ord = mk(g, 'circle', { r: 0, class: 'ring' }), rider = mk(g, 'circle', { r: 3.2, class: 'dot' });
-        return (t) => {
-          const P = 2.6, cyc = Math.floor(t / P), T = t - cyc * P, r = rng(cyc * 97 + 5);
-          const an = r() * 6.283, rad = 14 + r() * 18, ox = 120 + Math.cos(an) * rad, oy = 42 + Math.sin(an) * rad * 0.9;
-          ord.setAttribute('cx', ox); ord.setAttribute('cy', oy); ord.setAttribute('r', 3 + Math.min(1, T / 0.5) * 5); ord.style.opacity = T < 1.6 ? 1 : 0.2;
-          let k = T < 0.3 ? 0 : T < 1.3 ? ease((T - 0.3) / 1) : T < 1.6 ? 1 : 1 - ease((T - 1.6) / 1);
-          rider.setAttribute('cx', 120 + (ox - 120) * k); rider.setAttribute('cy', 42 + (oy - 42) * k);
-        };
+        const X = (v) => 10 + v / 40 * 218;
+        txt(g, 0, 11, 'Contribution margin');
+        mk(g, 'line', { x1: X(0), y1: 52, x2: X(40), y2: 52, class: 'base' });
+        [0, 10, 20, 30, 40].forEach((v) => { mk(g, 'line', { x1: X(v), y1: 49, x2: X(v), y2: 55, class: 'base' }); txt(g, X(v), 69, v + '%', 'tx', 'middle'); });
+        mk(g, 'rect', { x: X(12), y: 45, width: X(20) - X(12), height: 14, rx: 2, class: 'gd' });
+        txt(g, (X(12) + X(20)) / 2, 38, 'Industry 12–20%', 'tx', 'middle');
+        const d = mk(g, 'circle', { cx: X(0), cy: 52, r: 5, class: 'dot' }), lab = txt(g, X(31.8), 38, 'My P&L 31.8%', 'txk', 'middle');
+        return (t) => { const k = ease(t / 1.3); d.setAttribute('cx', X(31.8 * k).toFixed(1)); lab.style.opacity = k > 0.95 ? 1 : 0; };
       },
       ab(g) {
-        mk(g, 'line', { x1: 6, y1: 50, x2: 234, y2: 50, class: 'base dash' }); txt(g, 234, 46, 'p = 0.05', 'tx', 'end');
-        mk(g, 'path', { d: 'M6 80C90 80 170 70 234 52', class: 'hid' }); txt(g, 6, 74, 'Sequential boundary', 'txk');
-        const walk = mk(g, 'polyline', { class: 'ln' }), alarms = mk(g, 'g', {});
-        let cyc = -1, P = [];
-        return (t) => {
-          const c = Math.floor(t / 8), T = t - c * 8;
-          if (c !== cyc) { cyc = c; const r = rng(c * 31 + 7); let y = 22; P = []; for (let i = 0; i < 64; i++) { y += (r() - 0.5) * 11 + (28 - y) * 0.06; if (i % 16 === 9) y += 14; P.push([6 + i * 3.6, Math.max(6, Math.min(62, y))]); } }
-          const n = Math.max(2, Math.floor(Math.min(1, T / 5) * 64));
-          walk.setAttribute('points', pts(P.slice(0, n)));
-          alarms.innerHTML = ''; for (let i = 1; i < n; i++) if (P[i][1] > 50 && P[i - 1][1] <= 50) mk(alarms, 'circle', { cx: P[i][0], cy: 50, r: 3, class: 'dot' });
-        };
+        return hbars(g, [['Planned test', 1, '1×'], ['Naive peeking', 2.3, '2.3×', 1]], { max: 2.3, cap: 'False positives', x0: 84, w: 116, top: 28, gap: 26, bh: 11 });
       },
       lending(g) {
-        mk(g, 'line', { x1: 10, y1: 74, x2: 230, y2: 74, class: 'base' });
-        const mkc = (end, cls) => { const a = []; for (let i = 0; i <= 30; i++) { const x = 12 + i * 7.2; a.push([x, 74 - (74 - end) * Math.sqrt(i / 30)]); } return mk(g, 'polyline', { points: pts(a), class: cls, pathLength: 1, 'stroke-dasharray': 1 }); };
-        const cs = [62, 59, 56, 53].map(e => mkc(e, 'ln')); const hi = mkc(16, 'hi');
-        txt(g, 230, 12, 'Missed an early EMI', 'txk', 'end');
-        return (t) => { const T = t % 6.5, k = ease(T / 3); cs.concat(hi).forEach(c => c.setAttribute('stroke-dashoffset', (1 - k).toFixed(3))); };
+        return hbars(g, [['Paid early EMIs', 1.9, '1.9%'], ['Missed an early EMI', 6.7, '6.7%', 1]], { max: 6.7, cap: 'Default rate', x0: 106, w: 96, top: 28, gap: 26, bh: 11 });
       },
       ecom(g) {
-        const r = rng(41), clus = [[6, 52], [70, 118], [138, 176], [196, 234]], ticks = [], br = [];
-        clus.forEach(([a, b], ci) => {
-          const n = 5 + Math.floor(r() * 4);
-          for (let i = 0; i < n; i++) { const x = a + (b - a) * (i / (n - 1)) + (r() - 0.5) * 3; ticks.push({ x, ci, el: mk(g, 'line', { x1: x, y1: 18, x2: x, y2: 46, class: 'tick' }) }); }
-          br.push(mk(g, 'path', { d: `M${a} 56v6H${b}v-6`, class: 'hi', pathLength: 1, 'stroke-dasharray': 1 }));
-        });
-        txt(g, 6, 80, 'Sessions after a 30-minute gap');
-        ticks.sort((p, q) => p.x - q.x);
-        return (t) => {
-          const T = t % 7, k = Math.min(1, T / 4.2), shown = Math.floor(k * ticks.length);
-          ticks.forEach((q, i) => { q.el.style.opacity = i < shown ? 1 : 0.12; });
-          br.forEach((b, ci) => { const last = ticks.map((q, i) => q.ci === ci ? i : -1).reduce((m, v) => Math.max(m, v), -1); b.setAttribute('stroke-dashoffset', shown > last ? 0 : 1); b.style.transition = 'stroke-dashoffset .5s'; });
-        };
+        const x0 = 58, w = 172;
+        txt(g, x0 - 6, 22, 'Brands', 'tx', 'end'); txt(g, x0 - 6, 60, 'Revenue', 'tx', 'end');
+        mk(g, 'rect', { x: x0, y: 13, width: w, height: 12, rx: 2, class: 'trkbg' }); mk(g, 'rect', { x: x0, y: 51, width: w, height: 12, rx: 2, class: 'trkbg' });
+        const link = mk(g, 'path', { class: 'gd', d: `M${x0} 25L${x0 + 0.15 * w} 25L${x0 + 0.8 * w} 51L${x0} 51Z` });
+        const a = mk(g, 'rect', { x: x0, y: 13, width: 0, height: 12, rx: 2, class: 'barh' }), b = mk(g, 'rect', { x: x0, y: 51, width: 0, height: 12, rx: 2, class: 'barh' });
+        const ta = txt(g, x0 + 0.15 * w + 6, 22, 'Top 15%', 'txk'), tb = txt(g, x0 + 0.8 * w + 6, 60, '80%', 'txk');
+        txt(g, 0, 80, 'Top 15% of brands drive 80% of revenue');
+        return (t) => { const k = ease(t / 1.2); a.setAttribute('width', (0.15 * w * k).toFixed(1)); b.setAttribute('width', (0.8 * w * k).toFixed(1)); link.style.opacity = 0.6 * k; ta.style.opacity = tb.style.opacity = k; };
       },
       vol(g) {
-        const r = rng(19), N = 360, v = [], ga = [], ls = [];
-        let x = 0.3; for (let i = 0; i < N; i++) { x += (r() - 0.5) * 0.12 + (0.3 - x) * 0.05; if (r() < 0.025) x += 0.35 * r(); x = Math.max(0.04, Math.min(0.95, x)); v.push(x); }
-        let e1 = v[0], e2 = v[0]; for (let i = 0; i < N; i++) { e1 += (v[i] - e1) * 0.1; e2 += (v[i] - e2) * 0.42; ga.push(e1); ls.push(e2); }
-        const a = mk(g, 'polyline', { class: 'ln' }), b = mk(g, 'polyline', { class: 'lnd' }), c = mk(g, 'polyline', { class: 'hi' });
-        txt(g, 6, 82, 'GARCH', 'tx'); txt(g, 60, 82, 'LSTM', 'txk');
-        const win = 72, map = (arr, o) => arr.slice(o, o + win).map((y, i) => [6 + i * (228 / (win - 1)), 70 - y * 66]);
-        return (t) => { const o = Math.floor(t * 9) % (N - win); a.setAttribute('points', pts(map(v, o))); b.setAttribute('points', pts(map(ga, o))); c.setAttribute('points', pts(map(ls, o))); };
+        // indexed to GARCH(1,1) = 100: the LSTM is 29% lower than GARCH and 14% lower than HAR-RV, so HAR-RV = 71 / 0.86
+        return hbars(g, [['GARCH(1,1)', 100, '100'], ['HAR-RV', 82.6, '≈83'], ['LSTM', 71, '71', 1]], { max: 100, cap: 'Out-of-sample RMSE, GARCH = 100', x0: 74, w: 126, top: 22, gap: 20, bh: 10 });
       },
       mna(g) {
-        mk(g, 'line', { x1: 4, y1: 76, x2: 236, y2: 76, class: 'base' });
-        const hs = [], bars = [];
-        for (let i = 0; i < 10; i++) { hs.push(26 + i * 3.2); bars.push(mk(g, 'rect', { x: 6 + i * 19, width: 12, rx: 2, class: 'bar' })); }
-        const df = hs.map((h, i) => 1 / Math.pow(1.12, i + 1));
-        const npv = mk(g, 'rect', { x: 210, width: 22, rx: 3, class: 'barh' }); txt(g, 221, 8, 'NPV', 'txk', 'middle');
-        const tot = hs.reduce((s, h, i) => s + h * df[i], 0);
-        return (t) => {
-          const T = t % 7.5, k1 = ease(T / 1.5), k2 = ease((T - 2) / 1.5), k3 = ease((T - 3.9) / 1.1);
-          bars.forEach((b, i) => { const h = hs[i] * (1 - k2 * (1 - df[i])) * k1 * (1 - k3 * 0.55); b.setAttribute('y', 76 - h); b.setAttribute('height', Math.max(0, h)); });
-          const h = 60 * k3 * Math.min(1, tot / 240 + 0.4); npv.setAttribute('y', 76 - h); npv.setAttribute('height', h);
-        };
+        return hbars(g, [['Base DCF', 785, '$785mm', 1], ['After disruption', 738, '$738mm']], { max: 785, cap: 'NPV, 10-year DCF', x0: 92, w: 96, top: 28, gap: 26, bh: 11 });
       },
       ppl(g) {
         const r = rng(7), a = []; let y = 58; for (let i = 0; i <= 40; i++) { y += (r() - 0.5) * 4 + (58 - y) * 0.2; a.push([4 + i * 4.3, y]); }
@@ -1418,25 +1604,20 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
         };
       },
       nhpc(g) {
-        const Q = (tt) => [(1 - tt) ** 2 * 14 + 2 * (1 - tt) * tt * 40 + tt * tt * 228, (1 - tt) ** 2 * 76 + 2 * (1 - tt) * tt * 10 + tt * tt * 12];
-        const c = []; for (let i = 0; i <= 30; i++) c.push(Q(i / 30)); mk(g, 'polyline', { points: pts(c), class: 'hi' });
-        const r = rng(3); for (let i = 0; i < 34; i++) { const [x, y] = Q(0.05 + r() * 0.9); mk(g, 'circle', { cx: x + r() * 10, cy: Math.min(78, y + 6 + r() * 40), r: 1.6, class: 'gd' }); }
-        const ps = [0.22, 0.42, 0.62, 0.82].map(tt => { const [x, y] = Q(tt); return mk(g, 'circle', { cx: x, cy: y, r: 3.2, class: 'dot' }); });
-        txt(g, 236, 80, 'Risk →', 'tx', 'end');
-        return (t) => { const a = Math.floor(t / 1.1) % 4; ps.forEach((p, i) => p.setAttribute('r', i === a ? 5 : 3)); };
+        const cols = ['SD', 'Return', 'Beta', 'Sharpe'], x0 = 66, cw = 41, y0 = 20, rh = 15, cells = [];
+        cols.forEach((c, i) => txt(g, x0 + i * cw + (cw - 4) / 2, 12, c, 'tx', 'middle'));
+        for (let r = 0; r < 4; r++) { txt(g, x0 - 8, y0 + r * rh + 9, 'Portfolio ' + (r + 1), 'tx', 'end'); for (let c = 0; c < 4; c++) cells.push(mk(g, 'rect', { x: x0 + c * cw, y: y0 + r * rh, width: cw - 4, height: rh - 4, rx: 2, class: 'trkbg' })); }
+        return (t) => { const k = Math.floor(t / 0.09); cells.forEach((el, i) => el.setAttribute('class', i < k ? 'bar' : 'trkbg')); };
       },
       algo(g) {
-        const r = rng(23), L = [];
-        for (let i = 0; i < 12; i++) L.push({ grp: i % 3, ph: r() * 6.28, fq: 1.2 + r() * 2.2, amp: 6 + r() * 6, off: (r() - 0.5) * 14, el: mk(g, 'polyline', { class: 'aln' }) });
-        const base = [20, 42, 64];
-        txt(g, 236, 82, '12 → 3', 'txk', 'end');
+        const L = [], R = [20, 38, 56];
+        for (let i = 0; i < 12; i++) { const y = 6 + i * 5.6; for (const ry of R) L.push([y, ry, mk(g, 'line', { x1: 44, y1: y, x2: 44, y2: y, class: 'base' })]); mk(g, 'circle', { cx: 40, cy: y, r: 2.3, class: 'dm' }); }
+        const rs = R.map((y) => mk(g, 'circle', { cx: 176, cy: y, r: 0, class: 'dot' }));
+        txt(g, 40, 81, '12 indicators', 'tx', 'middle'); txt(g, 110, 81, 'PCA', 'tx', 'middle'); txt(g, 176, 81, '3 components', 'txk', 'middle');
         return (t) => {
-          const T = t % 7.5, m = T < 1.5 ? 0 : T < 3.5 ? ease((T - 1.5) / 2) : T < 5.6 ? 1 : 1 - ease((T - 5.6) / 1.6);
-          for (const l of L) {
-            const a = [];
-            for (let i = 0; i <= 24; i++) { const x = i / 24, mine = base[l.grp] + l.off + Math.sin(x * 6.28 * l.fq + l.ph + t * 0.6) * l.amp, mean = base[l.grp] + Math.sin(x * 6.28 * 1.4 + l.grp + t * 0.6) * 6; a.push([4 + x * 232, mine + (mean - mine) * m]); }
-            l.el.setAttribute('points', pts(a)); l.el.setAttribute('stroke-width', (1 + 1.3 * m).toFixed(2)); l.el.setAttribute('stroke-opacity', (0.35 + 0.65 * m).toFixed(2));
-          }
+          const k = ease(t / 1.3);
+          for (const [y, ry, el] of L) { el.setAttribute('x2', (44 + 128 * k).toFixed(1)); el.setAttribute('y2', (y + (ry - y) * k).toFixed(1)); el.style.opacity = 0.18 + 0.12 * k; }
+          rs.forEach((c) => c.setAttribute('r', (4.5 * ease((t - 1) / 0.5)).toFixed(2)));
         };
       },
     };
@@ -1451,6 +1632,13 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
       const it = { f, vis: false, t0: performance.now() }; live.push(it);
       new IntersectionObserver((es) => { it.vis = es[0].isIntersecting; if (it.vis) kick(); }, { threshold: 0.05 }).observe(box);
     });
+  }
+
+  /* ---------- the menu shows where you are ---------- */
+  {
+    const links = [...document.querySelectorAll('.nav ul a')], map = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) return; links.forEach((a) => a.classList.remove('on')); const a = map.get(e.target.id); if (a) a.classList.add('on'); }), { rootMargin: '-45% 0px -50% 0px' });
+    map.forEach((a, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
   }
 
   runScrubs();
