@@ -109,7 +109,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 </style>
 <nav class="nav" aria-label="Sections"><div class="wrap">
 <a class="me" href="#top">Saransh Yadav</a>
-<ul><li><a href="#featured">Projects</a></li><li><a href="#more">Side quests</a></li><li><a href="#experience">Experience</a></li><li><a href="#credentials">Certifications</a></li><li><a href="#about">About</a></li></ul>
+<ul><li><a href="#experience">Experience</a></li><li><a href="#featured">Projects</a></li><li><a href="#more">Side quests</a></li><li><a href="#credentials">Certifications</a></li><li><a href="#about">About</a></li></ul>
 
 <a class="btn cta" href="#contact">Get in touch</a>
 </div></nav>
@@ -180,32 +180,137 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 </header>
 
 <style>
-.feats{display:grid;gap:20px}
-.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:stretch;padding:clamp(24px,4vw,56px);border-radius:24px;background:var(--alt)}
-.feat:nth-child(even) .ft{order:2}
-.feat.pfm{background:light-dark(color-mix(in srgb,#E51A4D 7%,#f5f5f7),color-mix(in srgb,#E51A4D 15%,#141415))}
-.feat.drop{background:light-dark(#f4f0fb,#1e1433)}
-.feat.sarthi{background:light-dark(#eef2f6,#172b46)}
+.feats{display:grid;gap:0;border-top:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start;padding:30px 14px 34px;border-radius:0;background:none;box-shadow:inset 0 -1px 0 var(--line)}
+
+.feat.pfm{background:none}
+.feat.drop{background:none}
+.feat.sarthi{background:none}
 .feat.drop .stats,.feat.sarthi .stats,.feat.pfm .stats{border-top-color:color-mix(in srgb,var(--k) 22%,var(--line))}
 .ft{align-self:center}
 .viz canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
-.feat .k{font-size:15px;font-weight:600;color:var(--k)}
-.feat h3{font-family:"Inter Display","Inter",sans-serif;font-size:clamp(30px,3.6vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.08;margin-top:10px}
-.feat .s{font-size:18px;line-height:1.5;color:var(--ink2);margin:16px 0 0}
+.feat .k{font-size:13.5px;font-weight:600;color:var(--k)}
+.feat h3{font-family:"Inter Display","Inter",sans-serif;font-size:clamp(24px,2.2vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-top:8px}
+.feat .s{font-size:16px;line-height:1.55;color:var(--ink2);margin:12px 0 0;max-width:36em}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
-.stats b{display:block;font-family:"Inter Display","Inter",sans-serif;font-weight:700;letter-spacing:-.03em;font-size:clamp(28px,3vw,36px);line-height:1.05;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats b{display:block;font-family:"Inter Display","Inter",sans-serif;font-weight:700;letter-spacing:-.02em;font-size:clamp(24px,2.2vw,30px);line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
 .stats span{display:block;font-size:14px;line-height:1.35;color:var(--ink2);margin-top:4px}
 .role{font-size:15px;color:var(--ink2);margin:20px 0 0}
 .role b{color:var(--ink);font-weight:600}
 .feat .go{display:inline-block;margin-top:18px;font-size:17px}
-.viz{position:relative;min-height:380px;border-radius:18px;background:var(--raised);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.viz{position:relative;min-height:360px;border-radius:18px;background:var(--raised);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
 .viz .lbl{position:absolute;left:20px;bottom:14px;font-size:12px;color:var(--ink3)}
 #phone{min-height:440px}
 #phone .lbl{top:20px;bottom:auto}
 @media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.feat:nth-child(even) .ft{order:0}.viz{min-height:340px}}
 @media(max-width:480px){.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats div:last-child{grid-column:1 / -1}}
 </style>
-<section class="sec" id="featured" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap">
+<section class="sec" id="experience" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap">
+<div class="sh"><h2 class="dsp">Experience</h2></div>
+<div class="tl rv" aria-label="Timeline, drawn to scale">
+<div class="yrs" aria-hidden="true"><i></i><div><span style="left:0">2025</span><span style="left:50%">2026</span></div></div>
+<button class="row" type="button" data-job="sarthi" style="--k:var(--sarthi2)" aria-label="BITS Sarthi, Strategy and Growth Lead, April 2025 to now. Open details"><span><b>BITS Sarthi</b><small>Strategy &amp; Growth Lead</small></span><span class="lane"><span class="span on" style="left:12.5%;width:87.5%"></span><em class="dt inn" style="left:calc(12.5% + 14px)">Apr 2025 – now</em></span></button>
+<button class="row" type="button" data-job="grasim" style="--k:var(--fin)" aria-label="Grasim Industries, Research Intern, May to July 2025. Open details"><span><b>Grasim Industries</b><small>Research Intern</small></span><span class="lane"><span class="span" style="left:16.67%;width:12.5%;transition-delay:.15s"></span><em class="dt" style="left:calc(29.17% + 10px)">May – Jul 2025</em></span></button>
+<button class="row" type="button" data-job="pfm" style="--k:var(--pfm)" aria-label="Pocket FM, Growth Intern, July to December 2026. Open details"><span><b>Pocket FM</b><small>Growth Intern</small></span><span class="lane"><span class="span" style="left:75%;width:25%;transition-delay:.3s"></span><em class="dt" style="right:calc(25% + 10px)">Jul – Dec 2026</em></span></button>
+</div>
+<div class="jobs">
+<article class="job rv" id="job-pfm" style="--k:var(--pfm)"><div class="jh"><span class="k">Pre-placement offer</span><h3>Growth Intern, Pocket FM</h3><p class="m">Jul – Dec 2026 · Bengaluru · The world's largest audio series platform</p></div><div class="jb"><p class="sum">A growth role that often looked like technical product work. I built tools the team relied on, then took over writer acquisition for the US creator programme and turned one-off sends into a system that ops now runs.</p>
+<div class="gantt" style="--n:6" aria-label="Pocket FM workstreams, July to December 2026"><div class="gx"><span style="--at:0">Jul</span><span style="--at:1">Aug</span><span style="--at:2">Sep</span><span style="--at:3">Oct</span><span style="--at:4">Nov</span><span style="--at:5">Dec</span></div>
+<div class="gr"><span>Blind test</span><b><i style="--a:0;--b:3"></i></b></div>
+<div class="gr"><span>Screenplay skill</span><b><i style="--a:0;--b:3"></i></b></div>
+<div class="gr"><span>Writer acquisition</span><b><i style="--a:1;--b:6"></i></b></div></div><button class="more" type="button" aria-expanded="false" aria-controls="jd-pfm"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-pfm"><div class="jdi"><div class="its">
+<div class="it wide"><h4>Writer acquisition over WhatsApp and push<small>Aug – Dec 2026</small></h4>
+<ol class="flow" aria-label="How every campaign runs">
+<li><b>Cohort rules</b>by show, market and writer stage</li>
+<li><b>Databricks pull</b>for each campaign</li>
+<li><b>Filter</b>to fit the contest</li>
+<li><b>Deduplicate</b>before every send</li>
+<li><b>Send</b>WhatsApp and push, prize money in the creative</li>
+<li class="end"><b>KPI dashboard</b>by channel, locale and genre</li>
+</ol>
+<div class="b2s" aria-label="Results of my sends, 13 Aug to 2 Oct">
+<div class="b2 hi"><span>Books attributed</span><span class="tr"><i style="--w:100%"></i></span><b>316</b></div>
+<div class="b2"><span>Published a first chapter</span><span class="tr"><i style="--w:55.7%"></i></span><b>176</b></div>
+</div>
+<p class="cap">My sends, 13 Aug to 2 Oct: 316 books from 241 writers. I trained the ops person who now runs the sends, then moved to channel planning. <a class="lnk" href="#writers">Read the write-up</a></p></div>
+<div class="it wide"><h4>A blind test for AI generation models<small>Jul – Sep 2026</small></h4>
+<ol class="flow" aria-label="From blind votes to a new deal">
+<li><b>Several models</b>image and video generation in use</li>
+<li><b>Blind site</b>unlabelled outputs side by side</li>
+<li><b>907 rankings</b>144 creator reviewers, 19 briefs</li>
+<li><b>Ranking</b>top models from a vendor we already used</li>
+<li><b>AVP presents</b>to management and BizFin</li>
+<li class="end"><b>New deal</b>70% lower rate than the previous one</li>
+</ol>
+<div class="b2s" aria-label="Rate, previous deal indexed to 100">
+<div class="b2"><span>Previous deal</span><span class="tr"><i style="--w:100%"></i></span><b>100</b></div>
+<div class="b2 hi"><span>New deal</span><span class="tr"><i style="--w:30%"></i></span><b>30</b></div>
+</div>
+<p class="cap">Rate indexed to the previous deal. My AVP and I built the site; I turned the votes into the ranking. <a class="lnk" href="#blind">Read the write-up</a></p></div>
+<div class="it"><h4>Screenplay skill for AI video<small>Jul – Sep 2026</small></h4>
+<ol class="flow" aria-label="What the skill does">
+<li><b>Full script</b>read end to end</li>
+<li><b>Shot list</b>written by the skill</li>
+<li class="end"><b>Tagged</b>every character, location and object, matched to the character canvas</li>
+</ol>
+<div class="b2s" aria-label="Turnaround, recorded timings">
+<div class="b2"><span>Turnaround before</span><span class="tr"><i style="--w:100%"></i></span><b>100</b></div>
+<div class="b2 hi"><span>With the skill</span><span class="tr"><i style="--w:50%"></i></span><b>≈50</b></div>
+</div>
+<p class="cap">About 50% less turnaround in recorded timings, once the team built it into the pipeline. <a class="lnk" href="#screenplay">Read the write-up</a></p></div>
+<div class="it"><h4>Speech model evaluation</h4>
+<div class="strip"><div><b>5</b>speech models compared blind</div><div><b>64</b>blind rankings</div><div><b>1</b>hard requirement: clone a voice from reference audio</div></div>
+<p class="cap">API and open-weights models, with the number of speakers each supports recorded.</p></div>
+<div class="it wide"><h4>Platform migration and tooling</h4>
+<div class="strip"><div><b>Platform</b>rebuilt the team's workflows and skills on the new production platform, which production now runs on</div><div><b>Aspect ratios</b>image conversion workflow built with the platform developers, used by ad production for paid social</div><div><b>Edge cases</b>team-wide sweep of an internal tool, bugs routed to the developers</div></div></div>
+</div></div></div></div></article>
+<article class="job rv" id="job-sarthi" style="--k:var(--sarthi)"><div class="jh"><span class="k">Early-stage EdTech venture</span><h3>Strategy &amp; Growth Lead, BITS Sarthi</h3><p class="m">Apr 2025 – now · Mentorship and a test series for BITSAT aspirants, run by BITSians</p></div><div class="jb"><p class="sum">I work on what we sell and how it's priced: the interviews behind our pricing, the cohort that replaced our mentorship, and the spec for bitssarthi.in.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-sarthi"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-sarthi"><div class="jdi"><div class="its">
+<div class="it"><h4>Pricing from 80+ conversations</h4>
+<ol class="flow" aria-label="From interviews to revenue">
+<li><b>80+ interviews</b>students and parents</li>
+<li><b>Tiered pricing</b>set from what they told us</li>
+<li class="end"><b>₹10L+</b>in one admissions cycle</li>
+</ol>
+<div class="nest" aria-label="Three nested mock-test plans"><div><span><b>₹1,970</b> top plan</span><div><span>middle plan</span><div><span><b>₹940</b> entry plan</span></div></div></div></div>
+<p class="cap">Co-drove pricing for 3 nested mock-test plans, across 2 repricings in 30 days.</p></div>
+<div class="it"><h4>Delta-20</h4>
+<div class="ba"><div><small>Before</small><s>₹9,999</s><span>mentorship</span></div><i aria-hidden="true">→</i><div><small>After</small><b>₹14,999</b><span>cohort, capped at 20</span></div></div>
+<div class="dots" data-units="20" data-lit="20" aria-label="20 of 20 seats filled"></div>
+<p class="cap">All 20 seats filled. <a class="lnk" href="#sarthi">Read the write-up</a></p></div>
+<div class="it wide"><h4>bitssarthi.in</h4>
+<ol class="flow" aria-label="Spec to launch to fixes">
+<li><b>Spec</b>I wrote it with the founder; not the code</li>
+<li><b>Live</b>in under 2 weeks</li>
+<li class="end"><b>Fixes after launch</b>three issues I found and traced</li>
+</ol>
+<div class="fx">
+<div><b>Custom tests</b><span>too few hard questions, so the difficulty choice went and tests were capped at 142 questions</span></div>
+<div><b>Proctoring</b><span>iPad students wrongly flagged as leaving tests; traced and fixed</span></div>
+<div><b>Question bank</b><span>broken maths flagged in about 15% of items</span><div class="waf" data-units="100" data-lit="15" aria-label="About 15 in every 100 items"></div></div>
+</div></div>
+</div></div></div></div></article>
+<article class="job rv" id="job-grasim" style="--k:var(--fin)"><div class="jh"><span class="k">Aditya Birla Group</span><h3>Research Intern, Grasim Industries</h3><p class="m">May – Jul 2025</p></div><div class="jb"><p class="sum">Process research for byproduct recovery: which crystalliser technology to scale with, and why the textbook answer didn't fit this site.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-grasim"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-grasim"><div class="jdi"><div class="its">
+<div class="it wide"><h4>Technology benchmark</h4>
+<div class="b2s" aria-label="Against the comparison case, indexed to 100">
+<div class="b2 hi"><span>Opex, acid-based route</span><span class="tr"><i style="--w:65%"></i><i class="rg" style="--a:65%;--w:70%"></i></span><b>65–70</b></div>
+<div class="b2 hi"><span>Electricity, VAM crystalliser</span><span class="tr"><i style="--w:15%"></i></span><b>15</b></div>
+<div class="b2 hi"><span>CO₂, VAM crystalliser</span><span class="tr"><i style="--w:50%"></i><i class="rg" style="--a:50%;--w:70%"></i></span><b>50–70</b></div>
+</div>
+<p class="cap">Each bar against its comparison case, indexed to 100: opex against the other routes, electricity and CO₂ against conventional systems. Benchmarked 3 crystalliser technologies on energy, capex, opex and recovery.</p></div>
+<div class="it"><h4>The recommendation</h4>
+<div class="ba"><div><small>Considered</small><s>Textbook pick</s></div><i aria-hidden="true">→</i><div><small>Recommended</small><b>Hybrid design</b></div></div>
+<p class="cap">The site's 55 MW captive power plant inverted the cost case.</p></div>
+<div class="it"><h4>Scale-up</h4>
+<div class="b2s" aria-label="Byproduct recovery, tonnes per year">
+<div class="b2"><span>From</span><span class="tr"><i style="--w:49.7%"></i></span><b>93K TPA</b></div>
+<div class="b2 hi"><span>Scoped to</span><span class="tr"><i style="--w:100%"></i></span><b>187K TPA</b></div>
+</div>
+<p class="cap">Under zero liquid discharge and CPCB clearance constraints.</p></div>
+</div></div></div></div></article>
+</div>
+</div></section>
+
+<section class="sec alt" id="featured"><div class="wrap">
 <div class="sh"><h2 class="dsp">Featured projects</h2></div>
 <div class="feats">
 
@@ -377,7 +482,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
 
 </style>
-<section class="sec alt" id="more"><div class="wrap">
+<section class="sec" id="more"><div class="wrap">
 <div class="sh"><h2 class="dsp">Side quests</h2><p>Done in my own time: a product I built for myself, three product proposals, and nine analytics and finance projects.</p></div>
 <div class="seg rv" role="group" aria-label="Filter side quests">
 <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="case" aria-pressed="false">Product proposals</button><button type="button" data-f="data" aria-pressed="false">Analytics</button><button type="button" data-f="fin" aria-pressed="false">Finance</button>
@@ -446,113 +551,10 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 @media(max-width:900px){.job{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.row,.yrs{grid-template-columns:minmax(0,1fr);gap:8px}.yrs>i{display:none}.dt{font-size:11.5px}}
 </style>
-<section class="sec" id="experience"><div class="wrap">
-<div class="sh"><h2 class="dsp">Experience</h2></div>
-<div class="tl rv" aria-label="Timeline, drawn to scale">
-<div class="yrs" aria-hidden="true"><i></i><div><span style="left:0">2025</span><span style="left:50%">2026</span></div></div>
-<button class="row" type="button" data-job="sarthi" style="--k:var(--sarthi2)" aria-label="BITS Sarthi, Strategy and Growth Lead, April 2025 to now. Open details"><span><b>BITS Sarthi</b><small>Strategy &amp; Growth Lead</small></span><span class="lane"><span class="span on" style="left:12.5%;width:87.5%"></span><em class="dt inn" style="left:calc(12.5% + 14px)">Apr 2025 – now</em></span></button>
-<button class="row" type="button" data-job="grasim" style="--k:var(--fin)" aria-label="Grasim Industries, Research Intern, May to July 2025. Open details"><span><b>Grasim Industries</b><small>Research Intern</small></span><span class="lane"><span class="span" style="left:16.67%;width:12.5%;transition-delay:.15s"></span><em class="dt" style="left:calc(29.17% + 10px)">May – Jul 2025</em></span></button>
-<button class="row" type="button" data-job="pfm" style="--k:var(--pfm)" aria-label="Pocket FM, Growth Intern, July to December 2026. Open details"><span><b>Pocket FM</b><small>Growth Intern</small></span><span class="lane"><span class="span" style="left:75%;width:25%;transition-delay:.3s"></span><em class="dt" style="right:calc(25% + 10px)">Jul – Dec 2026</em></span></button>
-</div>
-<div class="jobs">
-<article class="job rv" id="job-pfm" style="--k:var(--pfm)"><div class="jh"><span class="k">Pre-placement offer</span><h3>Growth Intern, Pocket FM</h3><p class="m">Jul – Dec 2026 · Bengaluru · The world's largest audio series platform</p></div><div class="jb"><p class="sum">A growth role that often looked like technical product work. I built tools the team relied on, then took over writer acquisition for the US creator programme and turned one-off sends into a system that ops now runs.</p>
-<div class="gantt" style="--n:6" aria-label="Pocket FM workstreams, July to December 2026"><div class="gx"><span style="--at:0">Jul</span><span style="--at:1">Aug</span><span style="--at:2">Sep</span><span style="--at:3">Oct</span><span style="--at:4">Nov</span><span style="--at:5">Dec</span></div>
-<div class="gr"><span>Blind test</span><b><i style="--a:0;--b:3"></i></b></div>
-<div class="gr"><span>Screenplay skill</span><b><i style="--a:0;--b:3"></i></b></div>
-<div class="gr"><span>Writer acquisition</span><b><i style="--a:1;--b:6"></i></b></div></div><button class="more" type="button" aria-expanded="false" aria-controls="jd-pfm"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-pfm"><div class="jdi"><div class="its">
-<div class="it wide"><h4>Writer acquisition over WhatsApp and push<small>Aug – Dec 2026</small></h4>
-<ol class="flow" aria-label="How every campaign runs">
-<li><b>Cohort rules</b>by show, market and writer stage</li>
-<li><b>Databricks pull</b>for each campaign</li>
-<li><b>Filter</b>to fit the contest</li>
-<li><b>Deduplicate</b>before every send</li>
-<li><b>Send</b>WhatsApp and push, prize money in the creative</li>
-<li class="end"><b>KPI dashboard</b>by channel, locale and genre</li>
-</ol>
-<div class="b2s" aria-label="Results of my sends, 13 Aug to 2 Oct">
-<div class="b2 hi"><span>Books attributed</span><span class="tr"><i style="--w:100%"></i></span><b>316</b></div>
-<div class="b2"><span>Published a first chapter</span><span class="tr"><i style="--w:55.7%"></i></span><b>176</b></div>
-</div>
-<p class="cap">My sends, 13 Aug to 2 Oct: 316 books from 241 writers. I trained the ops person who now runs the sends, then moved to channel planning. <a class="lnk" href="#writers">Read the write-up</a></p></div>
-<div class="it wide"><h4>A blind test for AI generation models<small>Jul – Sep 2026</small></h4>
-<ol class="flow" aria-label="From blind votes to a new deal">
-<li><b>Several models</b>image and video generation in use</li>
-<li><b>Blind site</b>unlabelled outputs side by side</li>
-<li><b>907 rankings</b>144 creator reviewers, 19 briefs</li>
-<li><b>Ranking</b>top models from a vendor we already used</li>
-<li><b>AVP presents</b>to management and BizFin</li>
-<li class="end"><b>New deal</b>70% lower rate than the previous one</li>
-</ol>
-<div class="b2s" aria-label="Rate, previous deal indexed to 100">
-<div class="b2"><span>Previous deal</span><span class="tr"><i style="--w:100%"></i></span><b>100</b></div>
-<div class="b2 hi"><span>New deal</span><span class="tr"><i style="--w:30%"></i></span><b>30</b></div>
-</div>
-<p class="cap">Rate indexed to the previous deal. My AVP and I built the site; I turned the votes into the ranking. <a class="lnk" href="#blind">Read the write-up</a></p></div>
-<div class="it"><h4>Screenplay skill for AI video<small>Jul – Sep 2026</small></h4>
-<ol class="flow" aria-label="What the skill does">
-<li><b>Full script</b>read end to end</li>
-<li><b>Shot list</b>written by the skill</li>
-<li class="end"><b>Tagged</b>every character, location and object, matched to the character canvas</li>
-</ol>
-<div class="b2s" aria-label="Turnaround, recorded timings">
-<div class="b2"><span>Turnaround before</span><span class="tr"><i style="--w:100%"></i></span><b>100</b></div>
-<div class="b2 hi"><span>With the skill</span><span class="tr"><i style="--w:50%"></i></span><b>≈50</b></div>
-</div>
-<p class="cap">About 50% less turnaround in recorded timings, once the team built it into the pipeline. <a class="lnk" href="#screenplay">Read the write-up</a></p></div>
-<div class="it"><h4>Speech model evaluation</h4>
-<div class="strip"><div><b>5</b>speech models compared blind</div><div><b>64</b>blind rankings</div><div><b>1</b>hard requirement: clone a voice from reference audio</div></div>
-<p class="cap">API and open-weights models, with the number of speakers each supports recorded.</p></div>
-<div class="it wide"><h4>Platform migration and tooling</h4>
-<div class="strip"><div><b>Platform</b>rebuilt the team's workflows and skills on the new production platform, which production now runs on</div><div><b>Aspect ratios</b>image conversion workflow built with the platform developers, used by ad production for paid social</div><div><b>Edge cases</b>team-wide sweep of an internal tool, bugs routed to the developers</div></div></div>
-</div></div></div></div></article>
-<article class="job rv" id="job-sarthi" style="--k:var(--sarthi)"><div class="jh"><span class="k">Early-stage EdTech venture</span><h3>Strategy &amp; Growth Lead, BITS Sarthi</h3><p class="m">Apr 2025 – now · Mentorship and a test series for BITSAT aspirants, run by BITSians</p></div><div class="jb"><p class="sum">I work on what we sell and how it's priced: the interviews behind our pricing, the cohort that replaced our mentorship, and the spec for bitssarthi.in.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-sarthi"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-sarthi"><div class="jdi"><div class="its">
-<div class="it"><h4>Pricing from 80+ conversations</h4>
-<ol class="flow" aria-label="From interviews to revenue">
-<li><b>80+ interviews</b>students and parents</li>
-<li><b>Tiered pricing</b>set from what they told us</li>
-<li class="end"><b>₹10L+</b>in one admissions cycle</li>
-</ol>
-<div class="nest" aria-label="Three nested mock-test plans"><div><span><b>₹1,970</b> top plan</span><div><span>middle plan</span><div><span><b>₹940</b> entry plan</span></div></div></div></div>
-<p class="cap">Co-drove pricing for 3 nested mock-test plans, across 2 repricings in 30 days.</p></div>
-<div class="it"><h4>Delta-20</h4>
-<div class="ba"><div><small>Before</small><s>₹9,999</s><span>mentorship</span></div><i aria-hidden="true">→</i><div><small>After</small><b>₹14,999</b><span>cohort, capped at 20</span></div></div>
-<div class="dots" data-units="20" data-lit="20" aria-label="20 of 20 seats filled"></div>
-<p class="cap">All 20 seats filled. <a class="lnk" href="#sarthi">Read the write-up</a></p></div>
-<div class="it wide"><h4>bitssarthi.in</h4>
-<ol class="flow" aria-label="Spec to launch to fixes">
-<li><b>Spec</b>I wrote it with the founder; not the code</li>
-<li><b>Live</b>in under 2 weeks</li>
-<li class="end"><b>Fixes after launch</b>three issues I found and traced</li>
-</ol>
-<div class="fx">
-<div><b>Custom tests</b><span>too few hard questions, so the difficulty choice went and tests were capped at 142 questions</span></div>
-<div><b>Proctoring</b><span>iPad students wrongly flagged as leaving tests; traced and fixed</span></div>
-<div><b>Question bank</b><span>broken maths flagged in about 15% of items</span><div class="waf" data-units="100" data-lit="15" aria-label="About 15 in every 100 items"></div></div>
-</div></div>
-</div></div></div></div></article>
-<article class="job rv" id="job-grasim" style="--k:var(--fin)"><div class="jh"><span class="k">Aditya Birla Group</span><h3>Research Intern, Grasim Industries</h3><p class="m">May – Jul 2025</p></div><div class="jb"><p class="sum">Process research for byproduct recovery: which crystalliser technology to scale with, and why the textbook answer didn't fit this site.</p><button class="more" type="button" aria-expanded="false" aria-controls="jd-grasim"><span class="t">Show details</span><span class="pl" aria-hidden="true"></span></button><div class="jd" id="jd-grasim"><div class="jdi"><div class="its">
-<div class="it wide"><h4>Technology benchmark</h4>
-<div class="b2s" aria-label="Against the comparison case, indexed to 100">
-<div class="b2 hi"><span>Opex, acid-based route</span><span class="tr"><i style="--w:65%"></i><i class="rg" style="--a:65%;--w:70%"></i></span><b>65–70</b></div>
-<div class="b2 hi"><span>Electricity, VAM crystalliser</span><span class="tr"><i style="--w:15%"></i></span><b>15</b></div>
-<div class="b2 hi"><span>CO₂, VAM crystalliser</span><span class="tr"><i style="--w:50%"></i><i class="rg" style="--a:50%;--w:70%"></i></span><b>50–70</b></div>
-</div>
-<p class="cap">Each bar against its comparison case, indexed to 100: opex against the other routes, electricity and CO₂ against conventional systems. Benchmarked 3 crystalliser technologies on energy, capex, opex and recovery.</p></div>
-<div class="it"><h4>The recommendation</h4>
-<div class="ba"><div><small>Considered</small><s>Textbook pick</s></div><i aria-hidden="true">→</i><div><small>Recommended</small><b>Hybrid design</b></div></div>
-<p class="cap">The site's 55 MW captive power plant inverted the cost case.</p></div>
-<div class="it"><h4>Scale-up</h4>
-<div class="b2s" aria-label="Byproduct recovery, tonnes per year">
-<div class="b2"><span>From</span><span class="tr"><i style="--w:49.7%"></i></span><b>93K TPA</b></div>
-<div class="b2 hi"><span>Scoped to</span><span class="tr"><i style="--w:100%"></i></span><b>187K TPA</b></div>
-</div>
-<p class="cap">Under zero liquid discharge and CPCB clearance constraints.</p></div>
-</div></div></div></div></article>
-</div>
-</div></section>
+
 
 <style>
-.por{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px);margin-top:28px}
+.por{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px)}
 .pc{padding:20px 0 0;border-radius:0;background:none;border-top:1px solid var(--line)}
 .pc .m{font-size:14px;color:var(--ink3)}
 .pc h3{font-size:20px;font-weight:600;line-height:1.25;margin:6px 0 4px}
@@ -564,10 +566,6 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 </style>
 <section class="sec alt" id="leadership"><div class="wrap">
 <div class="sh"><h2 class="dsp">Positions of responsibility</h2></div>
-<div class="gantt ptl" style="--n:22" aria-label="Positions of responsibility, August 2024 to April 2026"><div class="gx"><span style="--at:0">Aug 2024</span><span style="--at:5">2025</span><span style="--at:17">2026</span></div>
-<div class="gr"><span>Students' Union</span><b><i style="--a:0;--b:10"></i></b></div>
-<div class="gr"><span>Peer Mentorship</span><b><i style="--a:12;--b:21"></i></b></div>
-<div class="gr"><span>Faculty Council</span><b><i style="--a:17;--b:21"></i></b></div></div>
 <div class="por">
 <div class="pc rv"><span class="m">Jan – Apr 2026</span><h3>Member, Student Faculty Council</h3><p class="o">BITS Pilani</p><div class="big" data-n="100" data-s="+">100+</div><p class="bl">students represented</p><p class="d">Represented students in faculty forums and carried curriculum and policy changes as written proposals.</p></div>
 <div class="pc rv"><span class="m">Aug 2025 – Apr 2026</span><h3>Executive Committee, Peer Mentorship Program</h3><p class="o">BITS Pilani</p><div class="big" data-n="150" data-s="+">150+</div><p class="bl">mentors coordinated</p><p class="d">Coordinated mentors and 15+ cross-discipline speakers for a talk series reaching 300+ students.</p></div>
@@ -596,10 +594,11 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid var(
 <div class="sh"><h2 class="dsp">Certifications</h2></div>
 <div class="certs">
 <div class="cc wide rv" style="--k:var(--act)"><span class="ic">ML</span><div><h3>Machine Learning Specialization</h3><p class="m">DeepLearning.AI and Stanford University, on Coursera. Feb 2026, 3 courses.</p>
+<a class="lnk v spec" href="https://coursera.org/verify/specialization/025EMXW3Z53K" target="_blank" rel="noopener">Verify the specialization ›</a>
 <ul><li><span>Supervised Machine Learning: Regression and Classification</span><a class="lnk v" href="https://coursera.org/verify/P2I6U4R10YCG" target="_blank" rel="noopener">Verify ›</a></li>
 <li><span>Advanced Learning Algorithms</span><a class="lnk v" href="https://coursera.org/verify/E6UP0BVU51A7" target="_blank" rel="noopener">Verify ›</a></li>
 <li><span>Unsupervised Learning, Recommenders, Reinforcement Learning</span><a class="lnk v" href="https://coursera.org/verify/ZSHVZ1ZZ9TEB" target="_blank" rel="noopener">Verify ›</a></li></ul>
-<a class="lnk v" href="https://coursera.org/verify/specialization/025EMXW3Z53K" target="_blank" rel="noopener">Verify the specialization ›</a></div></div>
+</div></div>
 <div class="cc wide rv" style="--k:var(--sarthi)"><span class="ic">Y</span><div><h3>Financial Markets, with Honors</h3><p class="m">Yale University, on Coursera. Taught by Robert J. Shiller. Jan 2025.</p><a class="lnk v" href="https://coursera.org/verify/64VI63KLBTUC" target="_blank" rel="noopener">Verify ›</a></div></div>
 </div>
 </div></section>
@@ -870,6 +869,22 @@ th{font-weight:600;color:var(--ink3);font-size:13px}
 @media(max-width:980px){.por{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.c{grid-template-columns:minmax(0,1fr) auto;row-gap:4px;padding:16px 6px}.c .k{grid-column:1;grid-row:1}.c .w{grid-column:2;grid-row:1;text-align:right;margin:0;align-self:center}.c h3{grid-column:1 / -1;grid-row:2}.c .sc{grid-column:1 / -1;grid-row:3;max-width:320px;margin-top:6px}.c .n{grid-column:1;grid-row:4;text-align:left}.c .cp{grid-column:1;grid-row:5;text-align:left}.c .go{grid-column:2;grid-row:4 / span 2;align-self:center}}
 @media(max-width:600px){.gantt{--lw:7.6em}.gr{font-size:12px}.ptl{--lw:8.4em}}
+
+.sec:not(.alt) .c:hover,.sec:not(.alt) .c:focus-visible{background:var(--alt)}
+.sec:not(.alt) .c.wide:hover .viz{background:var(--raised);box-shadow:inset 0 0 0 1px var(--line)}
+/* the job title stays in view while you read that job */
+@media(min-width:900px){.job>.jh{position:sticky;top:76px;align-self:start}}
+/* certifications: courses sit under their specialization */
+.cc.wide .spec{display:inline-block;margin:6px 0 4px}
+.cc.wide ul{margin:14px 0 0 clamp(20px,3vw,40px)}
+/* toolkit matrix across the full width, names on a slant */
+.mxw{overflow:visible}
+.mx{width:100%}
+.mx td{width:auto;min-width:38px}
+.mx tbody tr:not(.mxh) th{width:17rem}
+.mxp th{height:128px;position:relative;vertical-align:bottom;padding:0}
+.mxp th a{position:absolute;left:50%;bottom:10px;writing-mode:horizontal-tb;transform-origin:0 100%;transform:rotate(-40deg);margin:0;white-space:nowrap}
+@media(max-width:900px){.mxw{overflow-x:auto;padding-top:4px}.mx{width:auto;min-width:820px}}
 </style>
 <div class="scrim" id="scrim" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Project details" tabindex="-1"><button class="x" id="close" type="button" aria-label="Close">×</button><div class="sheet-in" id="sheet-in"><div id="sheet-body"></div></div></div></div>
 
